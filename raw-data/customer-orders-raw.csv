@@ -1,0 +1,1051 @@
+order_id,order_date,customer_name,email,phone,city,product,quantity,unit_price,payment_method
+ORD-1366,24/04/2024,Faisal Iqbal,faisal.iqbal@gmail.com,03452571875,  RWP  ,cricket bat,2,4148,JazzCash
+ORD-1571,2024-05-16,Hira Tariq,,0301-4676504,KARACHI ,mobile cover,2,Rs.573 ,JazzCash
+ORD-1998,2025-09-04,Saad Tariq,saad.tariq@gmail.com,,KARACHI ,Shalwar Kameez,0,"Rs. 3,797",Credit Card
+ORD-1423,10 Dec 2024,Tariq Zahra,tariq.zahra@gmail.com,0333-9838978,Islamabad,power bank,4," 3,180.00",Bank Transfer
+ORD-1762,10/01/2024,Maryam Farooq,maryam.farooq@gmail.com,0301-9700075,Lahore ,wrist watch,2," 5,302.00",Credit Card
+ORD-1821,02/01/2024,Saad Malik,saad.malik@gmail.com,03459398649,lahore,led bulb pack,3,Rs.919 ,Easypaisa
+ORD-1820,2024-01-17,Kiran Raza,kiran.raza@gmail.com,0321 7499943,Rawalpindi ,Water Bottle,5, 763.00,Bank Transfer
+ORD-1731,2024-05-25,Sana Raza,sana.raza@gmail.com,03458596810,Pindi,Backpack,2," 2,826.00",Cash on Delivery
+ORD-1084,20 Jul 2025,Yasir Hussain,yasir.hussain@gmail.com,0301-1262492,Isb,Bluetooth Headphones,1,"Rs.2,412 ",Bank Transfer
+ORD-1274,24/07/2025,Omar Shah,,0333-1985700,RWP,Water Bottle,5, 821.00,Credit Card
+ORD-1134,10/02/2024,Hira Malik,hira.malik@gmail.com,0321 3275826,rawalpindi,Kitchen Set,2,6808,
+ORD-1185,2024-12-26,Laiba Chaudhry,laiba.chaudhry@gmail.com,03455471188,ISB,SNEAKERS,2,"Rs.6,464 ",
+ORD-1647,2024-06-02,Ayesha Tariq,ayesha.tariq@gmail.com,0301-5458619,ISLAMABAD ,backpack,4,2957,
+ORD-1744,19 Dec 2024,Shahid Khan,shahid.khan@gmail.com,0321 8971766,Pindi,Sunglasses,3,"Rs. 2,051",Cash on Delivery
+ORD-1227,2024-02-17,Imran Ali,imran.ali@gmail.com,0333-4681195,Rawalpindi,wireless mouse,1, 764.00,JazzCash
+ORD-1656,2025-12-04,Shahid Chaudhry,shahid.chaudhry@gmail.com,0321 8361775,Karachi,school bag,3,"Rs.1,913 ",Credit Card
+ORD-1839,2025-04-06,Imran Ahmed,imran.ahmed@gmail.com,0301-3953859,Islamabad,Sunglasses,3," 2,166.00",Bank Transfer
+ORD-1754,13 May 2025,Faisal Asif,faisal.asif@gmail.com,03459175462,Lahore,CRICKET BAT,2,"Rs. 4,109",Easypaisa
+ORD-1212,2025-10-13,Omar Abbas,omar.abbas@gmail.com,0333-6276424,Karachi,TEA SET,2,  2745  ,Easypaisa
+ORD-1302,15-13-2024,Ali Siddiqui,,,LAHORE,led bulb pack,5,Rs. 934,JazzCash
+ORD-1183,2024-01-18,Laiba Farooq,laiba.farooq@gmail.com,0321 8333427,Khi,school bag,1,1958,Credit Card
+ORD-1347,26 Sep 2025,Omar Khan,omar.khan@gmail.com,0321 2072595,islamabad,Water Bottle,2,651,
+ORD-1909,2024-07-13,Saad Ahmed,saad.ahmed@gmail.com,0333-6413194,KHI,BACKPACK,3,2884,Credit Card
+ORD-1997,2024-03-19,Laiba Raza,laiba.raza@gmail.com,0301-8132233,RWP,Sunglasses,1," 2,101.00",
+ORD-1317,16/01/2025,Omar Iqbal,omar.iqbal@gmail.com,0321 7669032,karachi,TABLE LAMP,5,1843,Bank Transfer
+ORD-1008,19/10/2025,Muhammad Abbas,muhammad.abbas@gmail.com,0301-8935169,KARACHI ,CRICKET BAT,4,"Rs. 4,286",Cash on Delivery
+ORD-1914,2025-07-01,Iqra Malik,,0321 5534291,ISLAMABAD ,Cricket Bat,5,"  Rs. 4,295  ",Credit Card
+ORD-1303,2024-11-21,Mahnoor Iqbal,,03456922268,Lahore ,  bed sheet  ,1,2331,JazzCash
+ORD-1582,2024-07-19,Maryam Tariq,,0321 4944513,lahore,Charger Cable,5, 446.00,Cash on Delivery
+ORD-1490,2024-03-15,Noor Shah,noor.shah@gmail.com,03454499464,Isb,SNEAKERS,2,"  Rs.6,452  ",Credit Card
+ORD-1186,2025-04-16,Shahid Hussain,ahmedgmail.com,0301-6236326,Lahore ,Kitchen Set,2," 6,892.00",JazzCash
+ORD-1356,2025-03-14,Muhammad Ali,muhammad.ali@gmail.com,0321 1115938,Khi,kitchen set,3," 6,909.00",Credit Card
+ORD-1653,09/11/2025,Bilal Nawaz,,0321 3596356,ISB,Sneakers,4," 6,497.00",Credit Card
+ORD-1867,15/02/2024,Bilal Shah,bilal.shah@gmail.com,0333-8094894,RWP,Power Bank,2,"Rs. 3,007",Credit Card
+ORD-1481,22/05/2024,Ali Abbas,ali.abbas@gmail.com,03454056477,ISLAMABAD ,Power Bank,5,3120,JazzCash
+ORD-1661,20/04/2024,Amna Rana,amna.rana@gmail.com,03454228684,KARACHI ,sunglasses,1,"Rs. 2,169",Easypaisa
+ORD-1972,7 Jun 2024,Nida Asif,nida.asif@gmail.com,0333-2581212,Isb,Table Lamp,2,1829,Easypaisa
+ORD-1068,2025-05-28,Tariq Tariq,,0301-4293399,rwp,Sneakers,2,"Rs.6,443 ",Credit Card
+ORD-1535,25 Oct 2024,Hamza Khan,hamza.khan@gmail.com,03456353005,Lahore ,lawn suit,3,3295,Credit Card
+ORD-1295,2024-02-04,Noor Hussain,,0301-5858523,LAHORE,School Bag,3,1925,JazzCash
+ORD-1811,,Amna Ahmed,amna.ahmed@gmail.com,0301-4654144,karachi,Wireless Mouse,4,Rs. 866,Cash on Delivery
+ORD-1606,2025-04-07,Hamza Ahmed,hamza.ahmed@gmail.com,0301-1614312,lhr,Power Bank,2,"Rs. 3,023",JazzCash
+ORD-1289,10/06/2024,Nida Khan,nida.khan@gmail.com,0333-7248445,  rawalpindi  ,Power Bank,5,"Rs.3,107 ",JazzCash
+ORD-1805,17/12/2024,Imran Iqbal,imran.iqbal@gmail.com,0321 7540556,Islamabad,Table Lamp,3," 1,730.00",Easypaisa
+ORD-1369,8 May 2025,Omar Ahmed,omar.ahmed@gmail.com,0301-7454929,Rawalpindi,Sneakers,3,"Rs. 6,491",Easypaisa
+ORD-1306,19 Feb 2024,Ahmed Iqbal,ahmed.iqbal@gmail.com,0321 8110523,Rawalpindi ,  led bulb pack  ,1,857,Cash on Delivery
+ORD-1495,2024-10-04,Hassan Hussain,hassan.hussain@gmail.com,03456513425,lahore,water bottle,-2,Rs. 819,
+ORD-1645,21/01/2024,Iqra Iqbal,iqra.iqbal@gmail.com,0333-6442132,KARACHI ,Sneakers,2,"Rs. 6,401",Credit Card
+ORD-1154,2024-01-24,Laiba Asif,laiba.asif@gmail.com,0321 4784075,Lahore ,bed sheet,1," 2,347.00",
+ORD-1593,27/09/2024,Zainab Ahmed,zainab.ahmed@gmail.com,0333-6895221,Khi,shalwar kameez,5,"Rs.3,898 ",JazzCash
+ORD-1361,12/06/2024,Ayesha Khan,ayesha.khan@gmail.com,0333-7234284,rwp,  bed sheet  ,1,2333,Credit Card
+ORD-1659,2024-11-19,Yasir Ali,yasir.ali@gmail.com,0321 1403155,KARACHI ,Wireless Mouse,5,  Rs. 799  ,JazzCash
+ORD-1884,23 Jan 2024,  Usman Tariq  ,usman.tariq@gmail.com,03452196088, islamabad,Shalwar Kameez,3,3722,JazzCash
+ORD-1950,7 Feb 2025,Kiran Hussain,kiran.hussain@gmail.com,03456434567, islamabad,Charger Cable,4,Rs. 379,JazzCash
+ORD-1039,27 Aug 2025,Amna Malik,amna.malik@gmail.com,0321 4860745,lahore,School Bag,1,"Rs.1,929 ",Cash on Delivery
+ORD-1883,20/10/2025,Usman Asif,ahmedgmail.com,0321 9650943,Karachi,school bag,-2," 1,925.00",Easypaisa
+ORD-1868,12 May 2024,Faisal Akhtar,faisal.akhtar@gmail.com,0321 8543726,ISB,wireless mouse,5,Rs. 862,Easypaisa
+ORD-1961,2024-02-24,Iqra Siddiqui,iqra.siddiqui@gmail.com,0321 8052782,  KARACHI  ,wireless mouse,1,Rs. 771,JazzCash
+ORD-1894,2024-11-18,Hassan Hussain,hassan.hussain@gmail.com,0321 6836135,LAHORE,Bed Sheet,4,"  Rs. 2,403  ",JazzCash
+ORD-1592,2024-08-11,  Hassan Nawaz  ,,03453048456,Lahore,tea set,1,"Rs. 2,740",JazzCash
+ORD-1459,2025-06-20,Mahnoor Tariq,mahnoor.tariq@gmail.com,0301-7730232,Khi,Mobile Cover,5,652,JazzCash
+ORD-1433,19/06/2024,Tariq Farooq,tariq.farooq@gmail.com,03456955200,Khi,Kurti,4,"Rs.1,824 ",
+ORD-1523,10/03/2024,Hamza Abbas,hamza.abbas@gmail.com,0333-5315283,Isb,Sneakers,2,6410,Credit Card
+ORD-1018,14 Aug 2024,Sana Chaudhry,sana.chaudhry@gmail.com,0321 7442089,Pindi,School Bag,1,2049,JazzCash
+ORD-1561,5 Nov 2024,Iqra Abbas,iqra.abbas@gmail.com,0301-3439451,rawalpindi,Lawn Suit,4,"Rs. 3,260",JazzCash
+ORD-1937,2024-05-24,Ahmed Asif,ahmed.asif@gmail.com,03457773227,  Karachi  ,cricket bat,1,"Rs. 4,165",Credit Card
+ORD-1131,2024-01-14,Zainab Shah,,0333-3480985,  Islamabad  ,led bulb pack,4,Rs. 991,Easypaisa
+ORD-1415,2024-10-22,Hassan Chaudhry,hassan.chaudhry@gmail.com,0333-5349090,lhr,Water Bottle,4,Rs. 667,JazzCash
+ORD-1006,2025-06-16,Shahid Rana,shahid.rana@gmail.com,0321 6159230,Islamabad,Wireless Mouse,1,944,JazzCash
+ORD-1168,26/04/2024,Hira Malik,hira.malik@gmail.com,0321 6880713,Lahore ,Kitchen Set,1,6872,
+ORD-1492,21 Dec 2024,Yasir Chaudhry,yasir.chaudhry@gmail.com,0301-1761173,rwp,wireless mouse,4,Rs. 945,Credit Card
+ORD-1968,2025-02-10,Omar Butt,omar.butt@gmail.com,03455111472, islamabad,sunglasses,3,"Rs. 2,193",Credit Card
+ORD-1617,20/07/2025,Usman Ali,usman.ali@gmail.com,0333-6158936,Rawalpindi,cricket bat,4,"  Rs.4,293  ",Easypaisa
+ORD-1315,10/02/2024,Ali Abbas,ali.abbas@gmail.com,0333-1690263,Khi,LAWN SUIT,4,"Rs.3,194 ",Easypaisa
+ORD-1484,2024-07-26,Imran Zahra,,0333-9437990,Islamabad,wireless mouse,3,935,Credit Card
+ORD-1834,2024-08-05,Shahid Nawaz,shahid.nawaz@gmail.com,03451458294,Rawalpindi,Backpack,4,"Rs. 2,831",Easypaisa
+ORD-1268,02/10/2024,Ali Butt,ali.butt@gmail.com,03458109870,Rawalpindi ,Backpack,2,2892,Easypaisa
+ORD-1533,22/12/2024,Tariq Raza,tariq.raza@gmail.com,0301-2027878,islamabad,Charger Cable,3, 386.00,Credit Card
+ORD-1082,2024-05-27,Kiran Farooq,kiran.farooq@gmail.com,0333-1759836,ISB,Wireless Mouse,1,Rs. 870,Bank Transfer
+ORD-1529,12/02/2025,Faisal Asif,faisal.asif@gmail.com,0333-8008491,lahore,WRIST WATCH,5,5306,JazzCash
+ORD-1926,11/02/2025,Tariq Malik,sana@.com,0321 3746051,Lahore,cricket bat,3,4117,Easypaisa
+ORD-1558,2024-05-06,Laiba Raza,,0301-9277057,rawalpindi,water bottle,5,  Rs. 794  ,Bank Transfer
+ORD-1275,2025-03-09,Usman Abbas,usman.abbas@gmail.com,0301-9268480,lhr,BLUETOOTH HEADPHONES,3,"Rs. 2,379",JazzCash
+ORD-1116,2025-01-13,Fatima Raza,fatima.raza@gmail.com,0301-8802985,Karachi,power bank,3,"Rs.3,144 ",Credit Card
+ORD-1787,2024-05-28,  Kiran Chaudhry  ,kiran.chaudhry@gmail.com,0321 9039487,KHI,LED Bulb Pack,3,Rs. 907,Bank Transfer
+ORD-1691,24/06/2024,Fatima Iqbal,fatima.iqbal@gmail.com,0321 5475579,Lahore,school bag,1,"Rs. 1,981",Bank Transfer
+ORD-1514,12/02/2024,Laiba Hussain,laiba.hussain@gmail.com,0321 3808259,rwp,Wrist Watch,4,5468,Bank Transfer
+ORD-1209,17 Nov 2025,Fatima Hussain,fatima.hussain@gmail.com,0333-8164770,lahore,Table Lamp,0,"Rs.1,783 ",Bank Transfer
+ORD-1829,22 Oct 2024,Omar Mehmood,omar.mehmood@gmail.com,03457684223,Isb,Bluetooth Headphones,3,2366,Cash on Delivery
+ORD-1749,2025-08-10,Sadia Nawaz,sadia.nawaz@gmail.com,0321 7877280,rawalpindi,mobile cover,3,678,Credit Card
+ORD-1712,10 Jul 2024,Kiran Ali,kiran.ali@gmail.com,0301-4627767,ISLAMABAD ,bluetooth headphones,1,2404,Credit Card
+ORD-1167,2024-02-01,Sana Iqbal,sana.iqbal@gmail.com,0321 8042991,KHI,Water Bottle,5,Rs.778 ,Cash on Delivery
+ORD-1681,2025-09-24,Shahid Abbas,shahid.abbas@gmail.com,0333-3440417,Isb,bluetooth headphones,5,"Rs.2,376 ",Easypaisa
+ORD-1413,2024-08-10,Tariq Abbas,tariq.abbas@gmail.com,03455616776,Karachi,LED BULB PACK,4,Rs. 887,Bank Transfer
+ORD-1120,18/08/2024,Imran Raza,imran.raza@gmail.com,0321 2589226,Islamabad,wireless mouse,2,  Rs. 783  ,
+ORD-1016,01/07/2025,Muhammad Nawaz,muhammad.nawaz@gmail.com,0333-8235969,Lahore,Bluetooth Headphones,3,"Rs. 2,479",Bank Transfer
+ORD-1482,2024-05-17,Shahid Hussain,shahid.hussain@gmail.com,0321 8916759,Rawalpindi ,power bank,4," 3,043.00",Credit Card
+ORD-1907,3 Aug 2025,Tariq Butt,tariq.butt@gmail.com,0321 9830779,KHI,Kitchen Set,4,"Rs. 6,814",Credit Card
+ORD-1337,2025-09-25,Danish Khan,danish.khan@gmail.com,,LAHORE,Water Bottle,2,Rs.742 ,Bank Transfer
+ORD-1836,21 Aug 2024,Nida Nawaz,nida.nawaz@gmail.com,0321 3412846,lahore,Cricket Bat,4,4221,JazzCash
+ORD-1643,2024-05-18,Fatima Khan,fatima.khan@gmail.com,0321 7283559,Khi,Kurti,2,"Rs. 1,785",Credit Card
+ORD-1563,11 Oct 2025,Noor Asif,noor.asif@gmail.com,0321 9580538,KARACHI ,wrist watch,4,5387,Credit Card
+,14 Aug 2024,Yasir Iqbal,yasir.iqbal@gmail.com,03452913352,RWP,LED BULB PACK,2,961,Cash on Delivery
+ORD-1886,2024-02-18,Tariq Farooq,tariq.farooq@gmail.com,0301-1308281, islamabad,shalwar kameez,4,"Rs.3,800 ",Cash on Delivery
+ORD-1166,17 Mar 2024,Usman Malik,usman.malik@gmail.com,03454633834,Khi,tea set,4,"Rs. 2,803",Credit Card
+ORD-1964,20 Mar 2025,Sana Shah,sana.shah@gmail.com,0301-5884127,  lhr  ,Power Bank,2,"Rs. 3,134",Cash on Delivery
+ORD-1109,12/02/2024,  Ali Ali  ,ahmedgmail.com,0321 1868846,Karachi,Sneakers,1,6454,JazzCash
+ORD-1292,2025-02-24,Shahid Farooq,shahid.farooq@gmail.com,0301-7257547, islamabad,Backpack,4,2876,Cash on Delivery
+ORD-1835,2024-03-15,Maryam Tariq,maryam.tariq@gmail.com,03456441146,RWP,kitchen set,5,"Rs. 6,844",Bank Transfer
+,12/03/2025,Danish Iqbal,danish.iqbal@gmail.com,03457280761,karachi,Charger Cable,4,394,Bank Transfer
+ORD-1217,2024-05-25,Hira Chaudhry,hira.chaudhry@gmail.com,0301-3137316,lhr,Sunglasses,3,2136,Credit Card
+ORD-1741,2025-06-13,Sana Mehmood,sana.mehmood@gmail.com,0333-1755527,lhr,charger cable,2,Rs.510 ,Easypaisa
+ORD-1123,2024-11-08,Sana Raza,sana.raza@gmail.com,0321 4681115,rawalpindi,Kurti,3,"Rs. 1,901",Easypaisa
+ORD-1210,2024-07-02,Amna Shah,amna.shah@gmail.com,,ISLAMABAD ,school bag,5,"Rs.1,932 ",Cash on Delivery
+ORD-1440,2024-11-08,Imran Chaudhry,imran.chaudhry@gmail.com,0301-5495016,LAHORE,School Bag,4,"Rs.1,950 ",Bank Transfer
+ORD-1965,5 Oct 2024,Ayesha Chaudhry,ayesha.chaudhry@gmail.com,03457832871,Rawalpindi,wrist watch,2,"Rs. 5,451",Bank Transfer
+ORD-1207,2025-08-08,Mahnoor Abbas,mahnoor.abbas@gmail.com,0301-8981122,islamabad,Wireless Mouse,3,908,JazzCash
+ORD-1381,2024-07-11,Noor Iqbal,noor.iqbal@gmail.com,0301-6744913,Lahore ,backpack,2,"Rs. 2,920",JazzCash
+ORD-1497,2024-02-26,Kiran Asif,kiran.asif@gmail.com,03454810526,Islamabad,Kitchen Set,3," 6,832.00",Easypaisa
+ORD-1813,2024-01-02,Mahnoor Nawaz,mahnoor.nawaz@gmail.com,03455178217,Islamabad,  Water Bottle  ,2,Rs. 764,Cash on Delivery
+ORD-1077,2024-11-08,Sana Malik,sana.malik@gmail.com,0321 6541407,ISB,Kitchen Set,2,"Rs.6,904 ",Bank Transfer
+ORD-1236,06/03/2024,Laiba Ahmed,laiba.ahmed@gmail.com,0321 1906432,KARACHI ,charger cable,4,Rs. 361,Cash on Delivery
+ORD-1816,6 May 2024,Noor Zahra,noor.zahra@gmail.com,0301-4729058,Lahore,led bulb pack,1,1047,JazzCash
+ORD-1035,2025-04-19,Noor Asif,noor.asif@gmail.com,03458935224,karachi,LED BULB PACK,0,882,Credit Card
+ORD-1768,10/01/2024,Zainab Ali,zainab.ali@gmail.com,0321 5770133,ISLAMABAD ,LED Bulb Pack,5,Rs.995 ,Cash on Delivery
+ORD-1552,11 Mar 2024,Nida Ali,nida.ali@gmail.com,0333-3756096,rwp,school bag,2,"Rs. 1,996",JazzCash
+ORD-1184,04/05/2024,Sadia Ali,bilal@,0333-9254323,islamabad,tea set,5,"Rs. 2,655",Cash on Delivery
+ORD-1794,2024-10-08,Hira Rana,hira.rana@gmail.com,0333-1119359,Karachi,school bag,3,"Rs.1,965 ",Cash on Delivery
+ORD-1982,19/02/2024,Laiba Rana,laiba.rana@gmail.com,0321 8357492,rawalpindi,BACKPACK,4,"Rs.2,810 ",Cash on Delivery
+ORD-1038,12 Aug 2024,Maryam Abbas,maryam.abbas@gmail.com,0333-5195951,RWP,Tea Set,1,"Rs. 2,710",Easypaisa
+ORD-1931,2024-05-28,Sana Zahra,sana.zahra@gmail.com,03453350697,Islamabad,LAWN SUIT,2,"Rs.3,225 ",Bank Transfer
+ORD-1325,2 Dec 2024,Yasir Abbas,yasir.abbas@gmail.com,03456172822,ISB,led bulb pack,4,"Rs. 1,046",JazzCash
+ORD-1512,2024-02-06,Zainab Siddiqui,zainab.siddiqui@gmail.com,0333-6892169,Karachi,MOBILE COVER,-1,Rs. 705,Credit Card
+ORD-1408,2024-12-09,Shahid Abbas,shahid.abbas@gmail.com,0321 8248609,Isb,Cricket Bat,2,4273,Bank Transfer
+ORD-1655,2024-06-21,Iqra Ahmed,iqra.ahmed@gmail.com,0333-6372126,Karachi,POWER BANK,4,"Rs.3,188 ",Bank Transfer
+ORD-1364,not a date,Sana Farooq,sana.farooq@gmail.com,0321 4996614,lahore,mobile cover,1, 714.00,JazzCash
+ORD-1736,23 Nov 2024,  Sana Ahmed  ,sana.ahmed@gmail.com,0321 4805734,ISLAMABAD ,tea set,4,"Rs.2,826 ",JazzCash
+ORD-1995,2024-06-23,Hamza Nawaz,hamza.nawaz@gmail.com,0321 1609614,ISB,SUNGLASSES,2,2154,Credit Card
+ORD-1856,14 Dec 2025,Ali Iqbal,ali.iqbal@gmail.com,03453177667,lahore,Kurti,3,"Rs. 1,752",Easypaisa
+ORD-1341,2024-02-10,Nida Tariq,nida.tariq@gmail.com,0333-4156740,  Rawalpindi  ,Power Bank,5,"Rs. 3,188",Cash on Delivery
+ORD-1331,14/08/2024,Omar Iqbal,omar.iqbal@gmail.com,03451332374,Karachi,Tea Set,3,  2802  ,Credit Card
+ORD-1498,2025-04-25,Danish Shah,danish.shah@gmail.com,0301-6938069,lhr,cricket bat,5,"Rs. 4,142",Cash on Delivery
+ORD-1838,21/11/2024,Ali Khan,ali.khan@gmail.com,03458947199,KARACHI ,shalwar kameez,2," 3,811.00",Credit Card
+ORD-1773,20/08/2024,Sana Ali,no-email,0301-7874490,lhr,SCHOOL BAG,5,"Rs. 2,014",Easypaisa
+ORD-1866,2024-07-07,Amna Butt,amna.butt@gmail.com,0301-2026635,karachi,Wireless Mouse,5,Rs. 898,Credit Card
+ORD-1562,24 Apr 2025,Hira Iqbal,hira.iqbal@gmail.com,,Lahore ,Sunglasses,4,"Rs. 2,153",Cash on Delivery
+ORD-1285,11/10/2024,Fatima Rana,fatima.rana@gmail.com,03452961940,Lahore ,Wireless Mouse,1,Rs. 791,JazzCash
+ORD-1650,2024-02-07,Usman Hussain,usman.hussain@gmail.com,0321 9061942,KHI,Shalwar Kameez,1,"Rs. 3,772",Credit Card
+ORD-2000,27 Sep 2024,Tariq Raza,tariq.raza@gmail.com,0301-6864992,rwp,kitchen set,1,"Rs.6,826 ",JazzCash
+ORD-1314,2024-09-15,Shahid Rana,shahid.rana@gmail.com,03459301232,lhr,SNEAKERS,5,"Rs. 6,566",JazzCash
+ORD-1080,2025-02-15,Hira Tariq,hira.tariq@gmail.com,0333-6217344,lhr,bluetooth headphones,2,"Rs. 2,472",Credit Card
+ORD-1809,2024-08-09,Danish Rana,danish.rana@gmail.com,0301-4870860,KARACHI ,Mobile Cover,5,Rs. 583,Easypaisa
+ORD-1572,2024-04-14,Sadia Siddiqui,sadia.siddiqui@gmail.com,0301-9732674,Rawalpindi ,MOBILE COVER,4,Rs. 592,JazzCash
+ORD-1444,23/05/2024,Nida Abbas,nida.abbas@gmail.com,03459338861,lhr,Mobile Cover,4,607,Cash on Delivery
+ORD-1403,2024-06-15,Bilal Ali,bilal.ali@gmail.com,0301-1213654,Rawalpindi ,Tea Set,2,"Rs.2,823 ",Cash on Delivery
+ORD-1932,2024-11-15,Saad Raza,saad.raza@gmail.com,0301-5407512,rwp,tea set,2,"Rs.2,840 ",Easypaisa
+ORD-1664,18/04/2024,Hira Akhtar,hira.akhtar@gmail.com,0301-2011816,Khi,Tea Set,1,"Rs. 2,755",JazzCash
+ORD-1194,2024-10-21,Zainab Chaudhry,zainab.chaudhry@gmail.com,0333-1938227,Khi,Table Lamp,1,"Rs. 1,847",Credit Card
+ORD-1424,15/12/2024,Imran Ahmed,imran.ahmed@gmail.com,0301-8612879,LAHORE,Bluetooth Headphones,3,"Rs. 2,371",Credit Card
+ORD-1173,2025-08-25,Ali Butt,ali.butt@gmail.com,03451458868,ISLAMABAD ,water bottle,2,Rs.823 ,Easypaisa
+ORD-1536,2024-08-05,Sadia Iqbal,sana@.com,0333-1410703,karachi,sunglasses,1,"Rs.2,111 ",
+ORD-1872,6 Feb 2024,Kiran Hussain,kiran.hussain@gmail.com,0301-7813974,Rawalpindi,school bag,1,"Rs. 1,966",JazzCash
+ORD-1870,2025-09-03,Yasir Mehmood,yasir.mehmood@gmail.com,03452919945,  ISB  ,Cricket Bat,4,"Rs. 4,261",Bank Transfer
+ORD-1417,06/12/2024,Hamza Farooq,hamza.farooq@gmail.com,0301-9867252,Rawalpindi,Power Bank,1,"Rs.3,092 ",Credit Card
+ORD-1559,2025-12-14,Fatima Nawaz,fatima.nawaz@gmail.com,03458962894,rawalpindi,backpack,2,2822,JazzCash
+ORD-1100,4 Feb 2024,Mahnoor Hussain,mahnoor.hussain@gmail.com,03456755703,rwp,WRIST WATCH,4,5324,Bank Transfer
+ORD-1525,2025-07-02,Iqra Butt,iqra.butt@gmail.com,03459682223,RWP,wrist watch,2,5398,JazzCash
+ORD-1891,12/03/2024,Amna Abbas,,,ISLAMABAD ,Wrist Watch,1,"  Rs. 5,400  ",Bank Transfer
+ORD-1286,13 Dec 2025,Hamza Ahmed,hamza.ahmed@gmail.com,0333-3718341, islamabad,WRIST WATCH,2,"Rs. 5,351",
+ORD-1350,2024-07-27,Imran Rana,imran.rana@gmail.com,0301-8275056,Lahore,SCHOOL BAG,-1,"Rs. 1,954",Cash on Delivery
+ORD-1584,2025-05-05,Rabia Rana,rabia.rana@gmail.com,03452612629,Pindi,lawn suit,4,"Rs.3,186 ",Bank Transfer
+ORD-1649,26/06/2024,Amna Mehmood,amna.mehmood@gmail.com,0333-9422685,Islamabad,Backpack,4,"Rs. 2,885",Cash on Delivery
+ORD-1795,22/07/2024,Ayesha Iqbal,ayesha.iqbal@gmail.com,03458911074,RWP,wrist watch,2,5439,Bank Transfer
+ORD-1128,20 Mar 2025,Tariq Khan,tariq.khan@gmail.com,0321 1898516,RWP,Backpack,5,"Rs.2,867 ",Easypaisa
+ORD-1460,26 May 2024,Usman Asif,usman.asif@gmail.com,03453773979, islamabad,bluetooth headphones,2,"Rs. 2,427",JazzCash
+ORD-1799,07/05/2024,Imran Nawaz,ahmedgmail.com,0321 2090615,Khi,Bluetooth Headphones,3,"Rs. 2,481",JazzCash
+ORD-1713,2025-03-18,Faisal Asif,,0301-5087449,Lahore ,school bag,1," 1,954.00",Credit Card
+ORD-1260,2024-07-15,Shahid Malik,shahid.malik@gmail.com,0301-7313879,rwp,Backpack,3,"Rs. 2,980",Bank Transfer
+ORD-1394,11/01/2024,Hira Ahmed,hira.ahmed@gmail.com,0321 4586506,Isb,shalwar kameez,2,"Rs. 3,834",Credit Card
+ORD-1179,26 Nov 2024,Maryam Butt,maryam.butt@gmail.com,0321 7790959,lahore,cricket bat,3,"Rs. 4,281",Bank Transfer
+ORD-1043,2024-01-26,Hassan Shah,hassan.shah@gmail.com,0321 4442778,Rawalpindi ,School Bag,5,"Rs. 1,850",JazzCash
+ORD-1591,2024-01-04,Hassan Asif,hassan.asif@gmail.com,03455313296,  RWP  ,power bank,2,"Rs. 3,092",Easypaisa
+ORD-1991,5 Jun 2024,Mahnoor Ahmed,sana@.com,0333-7590851,Pindi,BACKPACK,2,"Rs. 2,874",Cash on Delivery
+ORD-1626,16 Apr 2024,Shahid Shah,shahid.shah@gmail.com,0321 3290010,Pindi,shalwar kameez,1,"Rs. 3,713",Easypaisa
+ORD-1555,2024-07-12,Ahmed Akhtar,ahmed.akhtar@gmail.com,0301-8189437,KARACHI ,wrist watch,3,5479,Bank Transfer
+ORD-1720,26/03/2024,  Usman Rana  ,usman.rana@gmail.com,0321 6217575,Pindi,Table Lamp,2,"Rs. 1,650",Credit Card
+ORD-1967,2024-02-13,Zainab Mehmood,ahmedgmail.com,0301-6712843,LAHORE,Shalwar Kameez,3,"Rs.3,700 ",Credit Card
+ORD-1638,15/02/2025,Faisal Siddiqui,faisal.siddiqui@gmail.com,03454958582,Rawalpindi,water bottle,1,746,Cash on Delivery
+ORD-1406,12 Nov 2024,Yasir Rana,yasir.rana@gmail.com,,ISB,TEA SET,3,"Rs. 2,806",Bank Transfer
+ORD-1910,13/01/2024,Nida Nawaz,nida.nawaz@gmail.com,0321 9741256,Lahore,wireless mouse,4,Rs. 847,Easypaisa
+ORD-1334,03/10/2025,Faisal Iqbal,faisal.iqbal@gmail.com,0333-3782058,lhr,Water Bottle,4,Rs. 800,Bank Transfer
+ORD-1657,1 Mar 2024,Iqra Rana,iqra.rana@gmail.com,0301-2653502,rawalpindi,power bank,1,"Rs.3,067 ",Bank Transfer
+ORD-1658,08/03/2024,Amna Zahra,amna.zahra@gmail.com,0301-7616024,LAHORE,kitchen set,4,"Rs. 6,965",Credit Card
+ORD-1291,21/10/2025,Hamza Shah,hamza.shah@gmail.com,0301-6792344,ISB,bed sheet,-2," 2,433.00",Easypaisa
+ORD-1019,20 Aug 2024,Danish Abbas,,03453670226,KARACHI ,School Bag,3,"Rs.2,046 ",Bank Transfer
+ORD-1763,21/07/2024,Ali Akhtar,,0333-7947694,  RWP  ,Tea Set,4,"Rs.2,731 ",JazzCash
+ORD-1807,2024-07-20,Maryam Butt,maryam.butt@gmail.com,0301-4064049,rawalpindi,CHARGER CABLE,1,516,Easypaisa
+ORD-1520,12/10/2024,Hassan Ali,hassan.ali@gmail.com,0321 8415929,Pindi,power bank,5," 3,003.00",Easypaisa
+ORD-1056,2024-03-07,Hira Khan,hira.khan@gmail.com,0321 4221313,ISLAMABAD ,Sneakers,1,"Rs.6,529 ",Credit Card
+ORD-1106,09/09/2024,Muhammad Malik,muhammad.malik@gmail.com,0333-5909595,islamabad,  Table Lamp  ,4," 1,665.00",JazzCash
+ORD-1846,2025-11-02,Bilal Farooq,user@@gmail.com,0321 9460643,rawalpindi,  Shalwar Kameez  ,3,"Rs. 3,763",JazzCash
+ORD-1633,2024-07-06,Hamza Butt,hamza.butt@gmail.com,0321 3344288,Rawalpindi ,  school bag  ,1," 2,040.00",Bank Transfer
+ORD-1922,2025-04-07,Rabia Siddiqui,rabia.siddiqui@gmail.com,0321 1222628,islamabad,Kitchen Set,2,"Rs. 6,825",Easypaisa
+ORD-1108,15-13-2024,Muhammad Chaudhry,muhammad.chaudhry@gmail.com,0301-3191007, islamabad,Mobile Cover,4,Rs. 554,JazzCash
+ORD-1237,2025-11-11,Bilal Siddiqui,bilal.siddiqui@gmail.com,0321 6471590,karachi,led bulb pack,2,868,Bank Transfer
+ORD-1267,2025-11-03,Yasir Siddiqui,yasir.siddiqui@gmail.com,0301-3358208,Lahore ,Sneakers,2,"Rs. 6,553",Easypaisa
+ORD-1869,26 Mar 2025,Laiba Tariq,laiba.tariq@gmail.com,03457950553,Isb,Bluetooth Headphones,3,"Rs. 2,519",Cash on Delivery
+ORD-1393,07/07/2024,Rabia Hussain,rabia.hussain@gmail.com,0301-7274015,lhr,SCHOOL BAG,5," 2,015.00",Credit Card
+ORD-1556,09/08/2024,Omar Malik,omar.malik@gmail.com,,lahore,Charger Cable,4,Rs. 358,Credit Card
+ORD-1294,2025-09-25,Danish Iqbal,danish.iqbal@gmail.com,03458383316,karachi,table lamp,2,"Rs.1,774 ",JazzCash
+ORD-1970,07/03/2024,Muhammad Asif,muhammad.asif@gmail.com,,KHI,Power Bank,-2,3094,Bank Transfer
+ORD-1094,not a date,Omar Siddiqui,omar.siddiqui@gmail.com,0333-2233237,RWP,Tea Set,2,"Rs. 2,839",Easypaisa
+ORD-1437,2024-03-17,Hassan Tariq,,0301-8607864,Karachi,Lawn Suit,0,"Rs. 3,181",Credit Card
+ORD-1620,2025-06-23,Muhammad Rana,muhammad.rana@gmail.com,0301-4722508,KHI,MOBILE COVER,1,  Rs. 689  ,JazzCash
+ORD-1044,2024-05-02,Saad Asif,saad.asif@gmail.com,03452066326,KARACHI ,WIRELESS MOUSE,1,865,Credit Card
+ORD-1625,2024-06-12,Ayesha Raza,ayesha.raza@gmail.com,,Khi,LED BULB PACK,5,"  1,014.00  ",Credit Card
+ORD-1470,2024-09-05,Amna Chaudhry,amna.chaudhry@gmail.com,0321 2627051,ISB,power bank,2,"Rs.3,196 ",Bank Transfer
+ORD-1487,01/06/2025,Fatima Rana,fatima.rana@gmail.com,0333-6487324,Lahore,Bluetooth Headphones,5," 2,373.00",Cash on Delivery
+ORD-1642,17/06/2024,Danish Chaudhry,danish.chaudhry@gmail.com,0301-9286387,karachi,Cricket Bat,2,"Rs. 4,194",Easypaisa
+ORD-1439,16/11/2024,Yasir Farooq,yasir.farooq@gmail.com,0301-7580192,Rawalpindi,Power Bank,3,"  3,107.00  ",Easypaisa
+ORD-1063,23/08/2024,Yasir Iqbal,yasir.iqbal@gmail.com,0301-9712003,KHI,  Shalwar Kameez  ,2,"Rs. 3,839",Cash on Delivery
+ORD-1717,2025-03-03,Iqra Butt,iqra.butt@gmail.com,0301-8105112,rawalpindi,SHALWAR KAMEEZ,2,"  3,702.00  ",JazzCash
+ORD-1602,2024-03-10,Muhammad Siddiqui,muhammad.siddiqui@gmail.com,0301-8149648,KARACHI ,kurti,2,"Rs. 1,865",Easypaisa
+ORD-1284,2024-10-08,Mahnoor Chaudhry,mahnoor.chaudhry@gmail.com,0301-7572195,Khi,Wireless Mouse,5,Rs.902 ,Easypaisa
+ORD-1181,05/03/2025,Amna Farooq,amna.farooq@gmail.com,0333-1589802,Khi,Sunglasses,5,2069,JazzCash
+ORD-1394,11/01/2024,Hira Ahmed,hira.ahmed@gmail.com,0321 4586506,Isb,shalwar kameez,2,"Rs. 3,834",Credit Card
+ORD-1310,7 Jun 2024,Imran Abbas,imran.abbas@gmail.com,03454176859,KHI,Bluetooth Headphones,5," 2,494.00",Credit Card
+ORD-1176,2024-11-07,Hamza Asif,hamza.asif@gmail.com,0321 6459913,lahore,wireless mouse,5,Rs. 837,Bank Transfer
+ORD-1697,12 Jan 2024,  Ahmed Butt  ,,0301-5679965,Lahore,Water Bottle,1,761,Bank Transfer
+ORD-1259,2025-01-27,Usman Khan,usman.khan@gmail.com,0321 4004727,lhr,Kurti,1,"Rs.1,919 ",Bank Transfer
+ORD-1517,07/12/2024,Yasir Tariq,,0301-1261602,Lahore,Shalwar Kameez,3," 3,745.00",JazzCash
+ORD-1127,2024-08-13,Amna Siddiqui,amna.siddiqui@gmail.com,0321 2701688,Karachi,Tea Set,1,"  Rs. 2,725  ",Easypaisa
+ORD-1020,05/12/2024,Usman Ahmed,usman.ahmed@gmail.com,03456551268,Karachi,power bank,4," 3,099.00",Credit Card
+ORD-1892,2025-10-04,Ali Khan,ali.khan@gmail.com,0301-4629844,Pindi,school bag,3,"Rs. 1,884",Easypaisa
+ORD-1216,2024-10-05,Shahid Abbas,shahid.abbas@gmail.com,03456207508,karachi,Lawn Suit,2,"Rs. 3,257",
+ORD-1270,14 Dec 2024,Ali Ali,ali.ali@gmail.com,0333-2684358,ISLAMABAD ,CHARGER CABLE,0,Rs. 538,Cash on Delivery
+ORD-1027,2025-03-07,Bilal Hussain,,0301-9123504,Rawalpindi ,bed sheet,2,"Rs. 2,377",Credit Card
+ORD-1952,22 Feb 2025,Fatima Chaudhry,,0321 5802780,ISLAMABAD ,wrist watch,1,"Rs.5,319 ",Cash on Delivery
+ORD-1137,09/06/2024,Maryam Hussain,maryam.hussain@gmail.com,0321 5381318,Rawalpindi,Charger Cable,5,Rs.453 ,
+ORD-1159,10/03/2025,Sadia Abbas,sadia.abbas@gmail.com,0301-7260091,ISB,Wrist Watch,5," 5,440.00",Easypaisa
+ORD-1912,24/10/2025,Laiba Asif,laiba.asif@gmail.com,0333-2160364,ISB,Bluetooth Headphones,1,2505,Bank Transfer
+ORD-1759,10/09/2024,Tariq Asif,tariq.asif@gmail.com,,RWP,Water Bottle,1,Rs. 697,Cash on Delivery
+ORD-1189,11/04/2025,Ahmed Akhtar,ahmed.akhtar@gmail.com,0321 4185480,LAHORE,SNEAKERS,3,"Rs. 6,428",
+ORD-1443,25/12/2025,Hassan Ali,hassan.ali@gmail.com,03452603174,rwp,Kitchen Set,3,6908,Cash on Delivery
+ORD-1092,7 Apr 2024,Saad Hussain,saad.hussain@gmail.com,0333-1781180,islamabad,Kitchen Set,3," 6,804.00",Credit Card
+ORD-1375,2025-01-08,  Usman Shah  ,usman.shah@gmail.com,,karachi,water bottle,3,815,Easypaisa
+ORD-1705,02/01/2024,Imran Mehmood,imran.mehmood@gmail.com,03451077233,Lahore,Cricket Bat,5,4179,Easypaisa
+ORD-1770,17 Apr 2024,Fatima Asif,fatima.asif@gmail.com,0321 6960576,Islamabad,TEA SET,5,2828,Bank Transfer
+ORD-1503,13/10/2025,Ayesha Chaudhry,ayesha.chaudhry@gmail.com,0301-7418748,islamabad,bed sheet,5,"Rs.2,407 ",Cash on Delivery
+ORD-1578,5 Feb 2025,Kiran Abbas,kiran.abbas@gmail.com,0321 6539032,rawalpindi,table lamp,4,"Rs. 1,720",Cash on Delivery
+ORD-1140,2024-11-06,Shahid Ali,shahid.ali@gmail.com,0321 1079079,rwp,Charger Cable,4,Rs.545 ,JazzCash
+ORD-1511,17/02/2025,Saad Hussain,saad.hussain@gmail.com,0321 4265164, islamabad,  Lawn Suit  ,1,"Rs. 3,184",Bank Transfer
+ORD-1029,10 Aug 2024,Sana Rana,sana.rana@gmail.com,,Rawalpindi ,Water Bottle,2,Rs. 711,Cash on Delivery
+ORD-1032,27 Jul 2025,Nida Chaudhry,nida.chaudhry@gmail.com,0333-2477398,Lahore,Wrist Watch,4,"Rs.5,431 ",Cash on Delivery
+ORD-1126,4 Oct 2025,Noor Akhtar,noor.akhtar@gmail.com,0333-2305378,lahore,Power Bank,1,"Rs.3,181 ",
+ORD-1404,2025-03-25,Maryam Tariq,maryam.tariq@gmail.com,03456631731,KARACHI ,Kitchen Set,3,6969,Easypaisa
+ORD-1070,2025-02-11,Shahid Zahra,shahid.zahra@gmail.com,0321 5487430,Islamabad,kitchen set,4,6957,JazzCash
+ORD-1597,2025-12-18,Sadia Ali,,0333-7772119,Karachi,Bed Sheet,3,"Rs. 2,489",Cash on Delivery
+ORD-1162,09/04/2025,Hassan Nawaz,hassan.nawaz@gmail.com,0301-2282825,KHI,cricket bat,1,"Rs. 4,241",Credit Card
+ORD-1297,2 Sep 2024,Omar Tariq,omar.tariq@gmail.com,0301-8433920,lhr,Water Bottle,5,Rs. 671,
+ORD-1668,32/01/2024,Muhammad Iqbal,muhammad.iqbal@gmail.com,0333-6854133,Khi,Tea Set,5,2714,JazzCash
+ORD-1862,28/07/2024,Hamza Zahra,hamza.zahra@gmail.com,0333-7780212,Lahore,BACKPACK,5,2991,Cash on Delivery
+ORD-1803,2024-12-13,Omar Rana,omar.rana@gmail.com,03457700086,Rawalpindi,Backpack,2,"Rs. 2,999",Credit Card
+ORD-1640,2024-01-28,Sadia Khan,sadia.khan@gmail.com,0333-8267065,Rawalpindi ,Tea Set,3,2838,Credit Card
+ORD-1876,15-13-2024,Nida Farooq,nida.farooq@gmail.com,0333-3263052,rwp,TABLE LAMP,2," 1,692.00",Credit Card
+ORD-1172,27/12/2024,Noor Ali,noor.ali@gmail.com,0321 6829664,Khi,Bed Sheet,3,2344,Cash on Delivery
+ORD-1925,2024-02-14,Sadia Siddiqui,sadia.siddiqui@gmail.com,03454667999,Rawalpindi,wrist watch,4,5393,JazzCash
+ORD-1678,18/05/2024,Ahmed Rana,,0321 4824400,Lahore ,TABLE LAMP,5,1763,Cash on Delivery
+ORD-1662,19/01/2024,Faisal Rana,,0321 3518731,ISB,cricket bat,3,"Rs.4,189 ",Cash on Delivery
+ORD-1913,09/10/2024,Ayesha Shah,ayesha.shah@gmail.com,0321 6331349,Lahore ,Sneakers,-1," 6,476.00",Cash on Delivery
+ORD-1560,2024-03-10,Iqra Malik,iqra.malik@gmail.com,0301-7555022,ISB,Power Bank,5,"Rs. 3,135",JazzCash
+ORD-1045,2024-12-15,Omar Siddiqui,omar.siddiqui@gmail.com,0321 6404139,lhr,Kurti,5,"Rs. 1,932",Credit Card
+ORD-1589,14/01/2024,Hamza Malik,hamza.malik@gmail.com,,lhr,wrist watch,3," 5,376.00",Cash on Delivery
+ORD-1551,03/06/2024,Laiba Tariq,laiba.tariq@gmail.com,0333-3749697,Rawalpindi ,Bluetooth Headphones,3,"Rs. 2,454",Bank Transfer
+ORD-1822,2025-12-25,Faisal Siddiqui,faisal.siddiqui@gmail.com,03451288432,LAHORE,Mobile Cover,-2,Rs. 746,Credit Card
+ORD-1064,03/01/2025,Rabia Siddiqui,rabia.siddiqui@gmail.com,0301-7815076,rwp,Mobile Cover,4,Rs. 558,JazzCash
+ORD-1333,12/12/2025,  Hira Rana  ,hira.rana@gmail.com,03455066006,ISLAMABAD ,Charger Cable,1,Rs.528 ,JazzCash
+ORD-1670,2024-12-21,Ayesha Nawaz,,0333-5522403,Pindi,Bluetooth Headphones,1,"Rs.2,431 ",Cash on Delivery
+ORD-1966,2025-03-17,Muhammad Hussain,muhammad.hussain@gmail.com,0321 7011139,Isb,power bank,5,"Rs. 3,012",
+ORD-1263,26 Sep 2024,Ayesha Shah,ayesha.shah@gmail.com,03457095738,RWP,  Shalwar Kameez  ,1,"Rs. 3,837",Easypaisa
+ORD-1753,10/04/2024,Kiran Ahmed,kiran.ahmed@gmail.com,0301-4072102,ISLAMABAD ,bluetooth headphones,-2,2532,Credit Card
+ORD-1881,5 Sep 2024,Noor Malik,noor.malik@gmail.com,0301-2429000,  KHI  ,SNEAKERS,1,6534,Easypaisa
+ORD-1232,11 Jan 2024,Hamza Khan,hamza.khan@gmail.com,03454551370,Pindi,  Bluetooth Headphones  ,1,"Rs.2,359 ",Bank Transfer
+ORD-1451,3 Sep 2024,Hira Farooq,hira.farooq@gmail.com,03453397195,Khi,Kitchen Set,3,"Rs. 6,975",Bank Transfer
+ORD-1450,2024-01-26,Noor Chaudhry,noor.chaudhry@gmail.com,0321 2532401,Karachi,led bulb pack,1,885,Bank Transfer
+ORD-1566,2025-10-27,Ali Chaudhry,ali.chaudhry@gmail.com,03451855521,KHI,sunglasses,4,"Rs. 2,099",JazzCash
+ORD-1301,10/10/2024,Hamza Malik,hamza.malik@gmail.com,0333-2009569,Lahore ,Wireless Mouse,2,Rs.899 ,Easypaisa
+ORD-1051,21/12/2024,Saad Siddiqui,saad.siddiqui@gmail.com,0321 7795314,  KARACHI  ,table lamp,1,1712,Bank Transfer
+ORD-1353,03/02/2025,Shahid Asif,shahid.asif@gmail.com,0333-1963205,Karachi,Lawn Suit,4,3273,JazzCash
+ORD-1448,2024-03-16,Ahmed Asif,ahmed.asif@gmail.com,0301-1093993,KARACHI ,backpack,5,2919,Cash on Delivery
+ORD-1023,16/03/2024,Ahmed Akhtar,ahmed.akhtar@gmail.com,0321 8801975,islamabad,Cricket Bat,1,"Rs. 4,248",Easypaisa
+ORD-1760,15 Feb 2025,Laiba Akhtar,laiba.akhtar@gmail.com,0321 5888009,Lahore,Bluetooth Headphones,5,"Rs. 2,508",Easypaisa
+ORD-1781,2024-02-20,Shahid Raza,shahid.raza@gmail.com,0301-4957943,Lahore ,tea set,4,2727,Easypaisa
+ORD-1632,2024-07-17,Sadia Khan,sadia.khan@gmail.com,0333-5916304,Isb,BLUETOOTH HEADPHONES,2,2511,Credit Card
+ORD-1169,05/02/2024,  Tariq Asif  ,tariq.asif@gmail.com,0333-9994347,Lahore ,Backpack,4,"Rs.2,941 ",Bank Transfer
+ORD-1197,2024-11-12,Hamza Malik,hamza.malik@gmail.com,0321 2885284,Lahore,power bank,1,3078,Cash on Delivery
+ORD-1765,2024-07-03,Kiran Raza,kiran.raza@gmail.com,0301-5348804,rawalpindi,Bluetooth Headphones,2,2517,Cash on Delivery
+ORD-1832,2024-09-03,Rabia Asif,rabia.asif@gmail.com,03455632814,KARACHI ,Power Bank,2,3125,Credit Card
+ORD-1629,11/04/2025,Amna Tariq,no-email,0301-7070025,Lahore,  Kitchen Set  ,4,"Rs. 6,969",JazzCash
+ORD-1431,18/06/2024,Yasir Siddiqui,yasir.siddiqui@gmail.com,03458532433,rwp,Sneakers,2,"Rs. 6,537",Bank Transfer
+ORD-1075,11 Sep 2024,Tariq Ahmed,tariq.ahmed@gmail.com,0321 9816043,KHI,kitchen set,3,"Rs.6,973 ",Easypaisa
+ORD-1603,2025-11-05,Omar Tariq,omar.tariq@gmail.com,0333-5275022,Lahore ,bed sheet,5,"Rs. 2,327",Easypaisa
+ORD-1296,3 Jun 2025,Mahnoor Khan,mahnoor.khan@gmail.com,0333-6195935,Khi,Kurti,5,"Rs.1,783 ",Credit Card
+ORD-1728,16/09/2025,Hassan Ali,hassan.ali@gmail.com,03458833357,Lahore ,sneakers,4,6502,Easypaisa
+ORD-1425,1 Jun 2025,Kiran Farooq,kiran.farooq@gmail.com,0333-4633007,Khi,Bluetooth Headphones,1,2377,Easypaisa
+ORD-1800,28/11/2025,Ayesha Zahra,ayesha.zahra@gmail.com,0321 4125422,LAHORE,LED Bulb Pack,1,Rs. 917,JazzCash
+ORD-1401,02/06/2025,Omar Rana,omar.rana@gmail.com,03457417663,Rawalpindi ,  backpack  ,2,"Rs. 2,952",Credit Card
+ORD-1372,2025-02-08,Danish Mehmood,danish.mehmood@gmail.com,0321 1287807,Islamabad,Power Bank,3,"Rs.3,199 ",Easypaisa
+ORD-1309,5 Apr 2024,Amna Akhtar,,0333-6228902,lhr,Sunglasses,2,2037,Credit Card
+ORD-1540,2024-01-16,Muhammad Nawaz,muhammad.nawaz@gmail.com,0321 6489746,LAHORE,CRICKET BAT,3," 4,254.00",JazzCash
+ORD-1783,11/09/2024,  Amna Tariq  ,amna.tariq@gmail.com,0333-3868387,Pindi,School Bag,2," 2,032.00",Cash on Delivery
+ORD-1278,22/12/2024,Usman Khan,usman.khan@gmail.com,03451735630,lhr,lawn suit,1,"Rs. 3,264",Cash on Delivery
+ORD-1887,2025-01-05,Kiran Butt,kiran.butt@gmail.com,0333-2519059,KHI,bed sheet,2,"Rs. 2,484",Bank Transfer
+ORD-1976,2025-03-03,Muhammad Tariq,muhammad.tariq@gmail.com,0321 5077123,ISB,School Bag,3,"Rs. 1,931",Bank Transfer
+ORD-1601,13/07/2024,Laiba Hussain,laiba.hussain@gmail.com,0321 8439215,KARACHI ,sneakers,2,6525,Easypaisa
+ORD-1119,04/07/2024,Zainab Butt,zainab.butt@gmail.com,0333-6172545,Islamabad,sunglasses,3,"Rs.2,180 ",Cash on Delivery
+ORD-1287,2025-01-26,Hira Raza,hira.raza@gmail.com,0321 2912087,KARACHI ,Tea Set,3,"Rs. 2,846",Credit Card
+ORD-1283,2024-03-05,Tariq Iqbal,tariq.iqbal@gmail.com,,karachi,Wrist Watch,4," 5,460.00",Credit Card
+ORD-1028,16/08/2024,Ayesha Khan,ayesha.khan@gmail.com,0301-4093109,Isb,TABLE LAMP,5,"Rs.1,811 ",JazzCash
+ORD-1462,2024-06-12,Sana Akhtar,sana.akhtar@gmail.com,0321 7680364,karachi,tea set,3,"Rs. 2,761",Bank Transfer
+ORD-1494,15 Aug 2024,Hassan Siddiqui,hassan.siddiqui@gmail.com,03456224943,KARACHI ,lawn suit,5," 3,193.00",Cash on Delivery
+ORD-1917,2024-09-17,Laiba Rana,laiba.rana@gmail.com,0333-7070228,KHI,LAWN SUIT,1," 3,207.00",JazzCash
+ORD-1343,7 Dec 2024,Omar Malik,omar.malik@gmail.com,03459178970,lahore,Shalwar Kameez,5,"Rs. 3,800",Bank Transfer
+ORD-1874,21 Jul 2025,Omar Malik,omar.malik@gmail.com,03455064835,lahore,Power Bank,3,"Rs. 3,010",JazzCash
+ORD-1885,12/06/2024,Iqra Zahra,iqra.zahra@gmail.com,,lhr,kitchen set,0,6863,Cash on Delivery
+ORD-1290,2024-02-11,Shahid Khan,shahid.khan@gmail.com,0301-3756910,rwp,kitchen set,5,  6875  ,Credit Card
+ORD-1955,15-13-2024,Sadia Khan,sadia.khan@gmail.com,03451085457,  karachi  ,charger cable,5,Rs.463 ,Cash on Delivery
+ORD-1194,2024-10-21,Zainab Chaudhry,zainab.chaudhry@gmail.com,0333-1938227,Khi,Table Lamp,1,"Rs. 1,847",Credit Card
+ORD-1699,21/09/2025,Iqra Siddiqui,,0333-9141900,ISLAMABAD ,  Bed Sheet  ,4,"Rs. 2,346",Cash on Delivery
+ORD-1992,18 Jan 2025,Ahmed Asif,ahmed.asif@gmail.com,0301-5694321,karachi,Lawn Suit,2,"Rs. 3,160",
+ORD-1726,2024-03-09,Nida Hussain,nida.hussain@gmail.com,0333-6763353,  Rawalpindi  ,Lawn Suit,5," 3,262.00",Cash on Delivery
+ORD-1014,28/09/2024,Muhammad Tariq,muhammad.tariq@gmail.com,03453970445,islamabad,Kurti,3," 1,950.00",JazzCash
+ORD-1554,03/03/2024,Yasir Rana,,0321 5057290,islamabad,kurti,1,"Rs. 1,825",JazzCash
+ORD-1586,16/04/2025,Iqra Mehmood,iqra.mehmood@gmail.com,0333-7556440,Islamabad,wrist watch,3,"Rs. 5,399",Bank Transfer
+ORD-1412,2025-08-13,Ayesha Chaudhry,,0321 6031885,rwp,wireless mouse,5,924,Credit Card
+ORD-1844,2025-11-19,Mahnoor Nawaz,mahnoor.nawaz@gmail.com,0333-9483659,  Isb  ,School Bag,3,2042,Cash on Delivery
+ORD-1977,2024-01-04,Laiba Rana,laiba.rana@gmail.com,0333-1454102,lahore,backpack,3," 2,997.00",Credit Card
+ORD-1685,2024-07-05,Laiba Rana,sana@.com,0321 5330007,RWP,school bag,3,"Rs. 1,863",Easypaisa
+ORD-1204,15 Aug 2024,Laiba Malik,laiba.malik@gmail.com,0301-1711620,KHI,Kitchen Set,1,"Rs. 6,848",Bank Transfer
+ORD-1788,20/09/2024,Tariq Malik,tariq.malik@gmail.com,0321 4823108,lahore,kurti,1,1888,Credit Card
+ORD-1594,11/07/2024,Noor Chaudhry,noor.chaudhry@gmail.com,0321 1704049,ISB,bed sheet,3,"  Rs. 2,466  ",Cash on Delivery
+ORD-1609,2024-01-06,Imran Raza,imran.raza@gmail.com,0301-9942753,rawalpindi,charger cable,4,377,JazzCash
+ORD-1505,2025-07-25,Sadia Abbas,sadia.abbas@gmail.com,0333-2490982,Rawalpindi ,Shalwar Kameez,1,"Rs. 3,884",Bank Transfer
+ORD-1827,2025-01-23,Mahnoor Ahmed,mahnoor.ahmed@gmail.com,0301-2878227,ISB,SUNGLASSES,2," 2,033.00",Credit Card
+ORD-1723,2025-09-08,Yasir Mehmood,yasir.mehmood@gmail.com,,Isb,kurti,5," 1,760.00",JazzCash
+ORD-1192,11/06/2024,Zainab Abbas,bilal@,0333-7917972,rwp,SCHOOL BAG,4,2046,Easypaisa
+ORD-1285,11/10/2024,Fatima Rana,fatima.rana@gmail.com,03452961940,Lahore ,Wireless Mouse,1,Rs. 791,JazzCash
+ORD-1024,2024-10-26,Tariq Farooq,tariq.farooq@gmail.com,0333-7217147,Isb,School Bag,1," 1,960.00",Bank Transfer
+ORD-1804,15/06/2024,Iqra Mehmood,iqra.mehmood@gmail.com,03452606916,rawalpindi,wireless mouse,5,Rs. 753,Bank Transfer
+ORD-1090,2024-09-15,Hassan Ahmed,hassan.ahmed@gmail.com,03451110936,Islamabad,WIRELESS MOUSE,3, 887.00,Cash on Delivery
+ORD-1700,2025-03-13,Hamza Rana,hamza.rana@gmail.com,0301-2319684,KARACHI ,table lamp,3,1680,Bank Transfer
+ORD-1420,26 Feb 2024,Noor Malik,noor.malik@gmail.com,0301-1593277,  karachi  ,power bank,1,"Rs. 3,026",Credit Card
+ORD-1543,2025-12-23,Yasir Rana,yasir.rana@gmail.com,0301-2071693,Pindi,bluetooth headphones,3,"Rs. 2,441",Bank Transfer
+ORD-1214,2024-10-25,Ayesha Rana,ayesha.rana@gmail.com,0333-4364763,lhr,wrist watch,4,"Rs. 5,471",JazzCash
+ORD-1389,23/10/2024,  Ahmed Mehmood  ,ahmed.mehmood@gmail.com,,lahore,cricket bat,2,"Rs. 4,176",JazzCash
+ORD-1037,2024-01-10,Yasir Khan,yasir.khan@gmail.com,03459911492,rawalpindi,bluetooth headphones,5,2447,JazzCash
+ORD-1455,2024-09-12,Imran Khan,imran.khan@gmail.com,0301-8822415,islamabad,Wrist Watch,2,5381,Cash on Delivery
+ORD-1349,2025-04-19,Muhammad Ahmed,muhammad.ahmed@gmail.com,0333-2247548,karachi,SCHOOL BAG,1,"Rs.1,915 ",JazzCash
+ORD-1152,2025-04-07,  Sadia Asif  ,sadia.asif@gmail.com,0333-3225862,ISLAMABAD ,Bed Sheet,0," 2,446.00",
+ORD-1001,2025-05-08,Faisal Hussain,faisal.hussain@gmail.com,0301-2719583,islamabad,wireless mouse,5,756,Credit Card
+ORD-1377,01/03/2025,Yasir Rana,yasir.rana@gmail.com,0321 9001944,Pindi,KURTI,1,"Rs. 1,933",JazzCash
+ORD-1105,27/12/2024,Iqra Shah,iqra.shah@gmail.com,0333-1540736,Lahore,BACKPACK,1,"Rs.2,998 ",JazzCash
+ORD-1474,26/02/2024,Nida Rana,nida.rana@gmail.com,03451397957,Karachi,charger cable,4,Rs.535 ,Easypaisa
+ORD-1391,11 Feb 2024,Kiran Mehmood,no-email,0333-3657314,islamabad,School Bag,5,1855,JazzCash
+ORD-1091,2024-05-26,Rabia Rana,,0321 7812009,Lahore,Mobile Cover,1,573,Bank Transfer
+ORD-1399,2024-01-07,Tariq Ali,tariq.ali@gmail.com,03454152731,ISLAMABAD ,lawn suit,5,3294,Easypaisa
+ORD-1939,2024-02-26,Hira Raza,,0333-6629344,lahore,kitchen set,2,"Rs. 6,928",Easypaisa
+ORD-1532,26/06/2025,Usman Mehmood,usman.mehmood@gmail.com,0301-3046457,Rawalpindi,Sunglasses,1,2000,JazzCash
+ORD-1155,2024-06-20,Noor Ahmed,noor.ahmed@gmail.com,0333-7007679,rawalpindi,BLUETOOTH HEADPHONES,5,2390,Credit Card
+ORD-1672,24/04/2024,Shahid Asif,shahid.asif@gmail.com,0301-9646777,  islamabad  ,Backpack,3," 2,842.00",JazzCash
+ORD-1510,01/12/2024,Amna Nawaz,amna.nawaz@gmail.com,0321 8228128,KARACHI ,TABLE LAMP,-2,"Rs. 1,734",Credit Card
+ORD-1342,2025-08-11,Ayesha Iqbal,ayesha.iqbal@gmail.com,0321 4672603,lahore,Wireless Mouse,1,Rs. 903,Credit Card
+ORD-1148,13 Jul 2025,Danish Tariq,danish.tariq@gmail.com,0301-2322557,Khi,bed sheet,4,"Rs.2,490 ",Cash on Delivery
+ORD-1871,14/10/2024,Omar Ahmed,omar.ahmed@gmail.com,0301-5965761,Isb,kitchen set,5,6968,
+ORD-1336,2024-11-20,Muhammad Nawaz,,03452437925,  ISLAMABAD  ,backpack,-2,"Rs. 2,949",Bank Transfer
+ORD-1890,2024-08-25,Yasir Ahmed,yasir.ahmed@gmail.com,0333-6686779,Khi,LED Bulb Pack,4, 883.00,JazzCash
+ORD-1112,2024-10-14,Hira Asif,hira.asif@gmail.com,0301-3898604,  ISLAMABAD  ,cricket bat,1,4201,Credit Card
+ORD-1072,15 Sep 2024,Iqra Farooq,,03452622046,LAHORE,Lawn Suit,3,"Rs. 3,293",Credit Card
+ORD-1616,2024-02-02,Noor Rana,noor.rana@gmail.com,0301-1788304,ISLAMABAD ,Tea Set,3,"Rs. 2,814",Bank Transfer
+ORD-1085,2025-11-27,Saad Asif,saad.asif@gmail.com,03454708481,LAHORE,table lamp,5," 1,838.00",Bank Transfer
+ORD-1610,22/09/2025,Bilal Butt,bilal.butt@gmail.com,0333-3887946,LAHORE,Tea Set,1,2700,Bank Transfer
+ORD-1727,19/10/2025,Amna Farooq,amna.farooq@gmail.com,0321 4701106,  Pindi  ,Lawn Suit,3," 3,217.00",JazzCash
+ORD-1596,1 Jan 2024,Mahnoor Farooq,mahnoor.farooq@gmail.com,0301-6498797,Lahore,wrist watch,3,"Rs. 5,496",Cash on Delivery
+ORD-1861,19 Jan 2024,Shahid Mehmood,shahid.mehmood@gmail.com,03455393118,ISLAMABAD ,SCHOOL BAG,4,"Rs. 2,038",JazzCash
+ORD-1269,10/07/2025,Laiba Tariq,laiba.tariq@gmail.com,03454965830,Karachi,Mobile Cover,4,Rs. 615,JazzCash
+ORD-1396,2024-06-21,Yasir Abbas,yasir.abbas@gmail.com,0333-7963867,LAHORE,KITCHEN SET,5,"Rs. 6,998",Credit Card
+ORD-1530,5 Jan 2025,Hamza Ali,hamza.ali@gmail.com,0321 1322326,Khi,shalwar kameez,3,"Rs. 3,878",Easypaisa
+ORD-1051,21/12/2024,Saad Siddiqui,saad.siddiqui@gmail.com,0321 7795314,  KARACHI  ,table lamp,1,1712,Bank Transfer
+ORD-1461,13/11/2025,Hira Hussain,hira.hussain@gmail.com,0301-8923978,karachi,charger cable,2,Rs.452 ,Easypaisa
+ORD-1107,21 Feb 2024,Faisal Siddiqui,faisal.siddiqui@gmail.com,0333-9650558,Khi,water bottle,1,Rs.848 ,Cash on Delivery
+ORD-1786,2024-09-16,Hassan Zahra,hassan.zahra@gmail.com,0301-5785550,lahore,tea set,3,"  Rs. 2,754  ",JazzCash
+ORD-1746,03/05/2024,Saad Butt,saad.butt@gmail.com,0301-4377359,LAHORE,table lamp,4,"Rs. 1,712",JazzCash
+ORD-1546,25/04/2024,Hira Rana,hira.rana@gmail.com,03455367811, islamabad,water bottle,1,764,Credit Card
+ORD-1013,2024-06-25,Imran Nawaz,imran.nawaz@gmail.com,0301-5394880,Islamabad,Bluetooth Headphones,2,"Rs. 2,489",Easypaisa
+ORD-1675,25/02/2024,Hassan Farooq,hassan.farooq@gmail.com,0333-9571450,rwp,School Bag,5,"Rs. 1,979",Bank Transfer
+ORD-1847,02/10/2024,Shahid Nawaz,shahid.nawaz@gmail.com,,islamabad,lawn suit,4,"Rs. 3,202",Bank Transfer
+ORD-1801,23/12/2024,Ali Ali,ali.ali@gmail.com,0333-4608636,lahore,Wireless Mouse,1,765,
+ORD-1398,2025-08-04,Ali Raza,ali.raza@gmail.com,0321 7933921,Khi,Cricket Bat,3,"Rs.4,297 ",JazzCash
+ORD-1196,24/10/2025,Omar Mehmood,omar.mehmood@gmail.com,0333-5467052,Islamabad,LED Bulb Pack,4,Rs. 943,Easypaisa
+ORD-1456,13/01/2024,Faisal Shah,faisal.shah@gmail.com,03456293899,rawalpindi,cricket bat,2," 4,145.00",Easypaisa
+ORD-1405,24/09/2025,Mahnoor Hussain,mahnoor.hussain@gmail.com,0333-4695275,Karachi,mobile cover,4,Rs. 642,Cash on Delivery
+ORD-1921,2024-08-19,Rabia Malik,rabia.malik@gmail.com,0321 3461797,Rawalpindi ,Kurti,5," 1,919.00",Bank Transfer
+ORD-1069,2024-10-21,Ali Shah,ali.shah@gmail.com,03455108369,Lahore ,table lamp,1,1690,Bank Transfer
+ORD-1628,2024-04-04,Saad Akhtar,saad.akhtar@gmail.com,03458212098,Isb,LED Bulb Pack,1,992,Bank Transfer
+ORD-1206,13/03/2025,Danish Iqbal,danish.iqbal@gmail.com,,rawalpindi,Kitchen Set,1,"Rs. 6,907",
+ORD-1493,01/03/2024,Usman Raza,usman.raza@gmail.com,0333-7260990,Islamabad,sneakers,4,"Rs.6,408 ",
+ORD-1614,20 Sep 2024,Hassan Ahmed,hassan.ahmed@gmail.com,03451677517,Karachi,tea set,1,"  Rs.2,650  ",JazzCash
+ORD-1680,04/05/2024,Ali Farooq,ali.farooq@gmail.com,0333-1529586,Lahore,Charger Cable,4,Rs.452 ,Bank Transfer
+ORD-1218,2024-09-23,Laiba Siddiqui,laiba.siddiqui@gmail.com,0333-2918019,Isb,table lamp,4,1667,Credit Card
+ORD-1732,2024-02-18,Hassan Zahra,hassan.zahra@gmail.com,0321 4508371,KHI,Bed Sheet,3,"Rs.2,368 ",
+ORD-1836,21 Aug 2024,Nida Nawaz,nida.nawaz@gmail.com,0321 3412846,lahore,Cricket Bat,4,4221,JazzCash
+ORD-1213,16/06/2024,Yasir Rana,,0301-9785019,rawalpindi,Cricket Bat,4,"Rs.4,199 ",Credit Card
+ORD-1414,2025-08-09,Hira Ahmed,hira.ahmed@gmail.com,0321 7002009,lhr,sunglasses,1,"Rs.2,044 ",Easypaisa
+ORD-1796,20 Feb 2024,Kiran Siddiqui,no-email,0333-4434928,KARACHI ,lawn suit,3,"Rs. 3,131",Credit Card
+ORD-1974,2025-07-11,Nida Mehmood,nida.mehmood@gmail.com,03451909939,  RWP  ,Cricket Bat,4,4145,JazzCash
+ORD-1750,4 Mar 2024,Noor Nawaz,noor.nawaz@gmail.com,0301-8474972,Karachi,KURTI,3,"Rs. 1,882",Easypaisa
+ORD-1975,12 Nov 2024,Saad Hussain,saad.hussain@gmail.com,03455910815,KHI,Wrist Watch,1," 5,373.00",Bank Transfer
+ORD-1060,26/11/2024,Ayesha Malik,ayesha.malik@gmail.com,0301-2053729,Pindi,power bank,4,3000,JazzCash
+ORD-1416,13 Dec 2024,Laiba Tariq,laiba.tariq@gmail.com,0301-8047372, islamabad,kurti,3,1905,Cash on Delivery
+ORD-1989,24/01/2024,Saad Hussain,saad.hussain@gmail.com,03453539937,Islamabad,LAWN SUIT,2,"Rs. 3,202",Credit Card
+ORD-1695,2024-02-01,Zainab Ahmed,zainab.ahmed@gmail.com,03452057480,Khi,kurti,0,1757,Credit Card
+ORD-1833,11 Aug 2024,Usman Abbas,usman.abbas@gmail.com,0301-3247918,LAHORE,lawn suit,4,"Rs. 3,263",Credit Card
+ORD-1225,08/07/2024,Imran Ahmed,imran.ahmed@gmail.com,0333-6789409,Islamabad,charger cable,4,Rs. 471,Credit Card
+ORD-1121,2 Feb 2024,Laiba Ahmed,laiba.ahmed@gmail.com,03457626978,Isb,Lawn Suit,2,"Rs. 3,190",JazzCash
+ORD-1041,2024-11-12,Kiran Nawaz,kiran.nawaz@gmail.com,0321 8910069, islamabad,Table Lamp,3,1816,JazzCash
+ORD-1256,06/10/2025,Danish Chaudhry,danish.chaudhry@gmail.com,03457368883,rwp,sneakers,1," 6,594.00",Cash on Delivery
+ORD-1499,2024-07-10,Nida Shah,nida.shah@gmail.com,0333-8995112,Pindi,Mobile Cover,1,Rs. 569,Credit Card
+ORD-1889,2024-03-22,Bilal Raza,bilal.raza@gmail.com,0321 1542718,Rawalpindi,water bottle,5,Rs.770 ,Bank Transfer
+ORD-1096,24/04/2024,Laiba Ali,laiba.ali@gmail.com,0333-2794698,Isb,sneakers,5,"Rs.6,497 ",Easypaisa
+ORD-1509,4 Jun 2025,,laiba.rana@gmail.com,0333-4757489,Isb,Charger Cable,4,501,JazzCash
+ORD-1480,18/02/2024,Hamza Ali,hamza.ali@gmail.com,0301-9174374,karachi,Charger Cable,5,543,Cash on Delivery
+ORD-1422,28/01/2024,Amna Abbas,amna.abbas@gmail.com,03453125939,Rawalpindi ,table lamp,3,"Rs.1,804 ",JazzCash
+ORD-1200,2025-05-08,Yasir Iqbal,yasir.iqbal@gmail.com,0321 3302852,karachi,Wireless Mouse,4, 829.00,Easypaisa
+ORD-1528,6 Aug 2024,Usman Iqbal,usman.iqbal@gmail.com,0301-7079798,KHI,charger cable,3, 371.00,Cash on Delivery
+,2024-07-06,Iqra Ahmed,iqra.ahmed@gmail.com,0321 3042032,rawalpindi,Wireless Mouse,2,794,Easypaisa
+ORD-1203,22 Dec 2024,Ahmed Nawaz,ahmed.nawaz@gmail.com,03458369982,Lahore ,Backpack,4,"Rs.2,903 ",Credit Card
+ORD-1710,27 Jun 2024,Omar Akhtar,,0301-5497120,rawalpindi,  SNEAKERS  ,3,"Rs.6,600 ",Credit Card
+ORD-1073,2024-10-11,Rabia Rana,rabia.rana@gmail.com,,Lahore ,Cricket Bat,3,"Rs.4,184 ",Bank Transfer
+ORD-1526,20 Jun 2024,Hamza Tariq,hamza.tariq@gmail.com,0301-9901791,Islamabad,Cricket Bat,1," 4,184.00",Easypaisa
+ORD-1466,2024-12-20,Nida Nawaz,nida.nawaz@gmail.com,0333-1681842,Lahore,sneakers,1,6497,Cash on Delivery
+ORD-1216,2024-10-05,Shahid Abbas,shahid.abbas@gmail.com,03456207508,karachi,Lawn Suit,2,"Rs. 3,257",
+ORD-1953,6 Jun 2024,Nida Abbas,nida.abbas@gmail.com,0301-3944407,Pindi,mobile cover,4,Rs.734 ,Bank Transfer
+ORD-1133,11 Jan 2024,Amna Chaudhry,amna.chaudhry@gmail.com,0301-6084418,rawalpindi,mobile cover,4,Rs.748 ,Easypaisa
+ORD-1186,2025-04-16,Shahid Hussain,ahmedgmail.com,0301-6236326,Lahore ,Kitchen Set,2," 6,892.00",JazzCash
+ORD-1919,2024-09-03,Imran Butt,imran.butt@gmail.com,0333-9289832,lhr,LED Bulb Pack,4,892,Credit Card
+ORD-1615,12/06/2024,Usman Nawaz,usman.nawaz@gmail.com,, islamabad,KITCHEN SET,4,"Rs. 6,853",Credit Card
+ORD-1409,2025-04-09,Laiba Mehmood,laiba.mehmood@gmail.com,0333-6116985,KHI,cricket bat,4,"Rs. 4,124",Bank Transfer
+ORD-1547,12/05/2025,Amna Farooq,amna.farooq@gmail.com,0301-4855572,Lahore,led bulb pack,2,Rs. 935,Bank Transfer
+ORD-1735,2024-04-04,Hassan Chaudhry,hassan.chaudhry@gmail.com,03459692233,Pindi,tea set,2,"Rs.2,797 ",Bank Transfer
+ORD-1457,05/07/2025,Imran Raza,,0321 8278852,lhr,  Bluetooth Headphones  ,3,2373,JazzCash
+ORD-1386,21/02/2025,Ayesha Chaudhry,ayesha.chaudhry@gmail.com,0321 5863789,KHI,school bag,2," 1,970.00",
+ORD-1669,2024-07-27,Hamza Nawaz,hamza.nawaz@gmail.com,0321 2074992,Karachi,backpack,3,2903,Cash on Delivery
+ORD-1793,2024-09-26,Saad Malik,saad.malik@gmail.com,0333-1716663,islamabad,kitchen set,4,6852,Easypaisa
+ORD-1722,2025-02-08,Mahnoor Zahra,mahnoor.zahra@gmail.com,0301-4254164,KARACHI ,Cricket Bat,4,"Rs. 4,164",Cash on Delivery
+ORD-1987,2025-11-16,Noor Hussain,noor.hussain@gmail.com,,Khi,table lamp,5,"Rs.1,806 ",Bank Transfer
+ORD-1392,18/12/2024,Mahnoor Shah,mahnoor.shah@gmail.com,03459600949,Rawalpindi ,lawn suit,3,"Rs. 3,200",Credit Card
+ORD-1513,07/03/2024,Saad Mehmood,saad.mehmood@gmail.com,0333-9979400, islamabad,Sneakers,5,6495,
+ORD-1994,2024-05-23,Fatima Akhtar,fatima.akhtar@gmail.com,0321 7998767,Khi,power bank,1,"Rs.3,131 ",Cash on Delivery
+ORD-1849,20/01/2025,  Omar Hussain  ,omar.hussain@gmail.com,0321 4834745,LAHORE,Cricket Bat,3,"Rs. 4,115",Cash on Delivery
+ORD-1004,2025-08-05,Faisal Chaudhry,faisal.chaudhry@gmail.com,0333-8187926,rawalpindi,WATER BOTTLE,1,Rs. 843,Cash on Delivery
+ORD-1962,16/04/2024,Faisal Khan,faisal.khan@gmail.com,0333-5962045,Khi,Kitchen Set,2,"Rs.6,882 ",Cash on Delivery
+ORD-1990,2025-12-07,Bilal Farooq,bilal.farooq@gmail.com,03455759495,KHI,kitchen set,3,"Rs. 6,898",
+ORD-1707,25 Sep 2024,Muhammad Zahra,muhammad.zahra@gmail.com,0301-5059357,KARACHI ,Sunglasses,4,"Rs.2,009 ",Bank Transfer
+ORD-1054,2025-08-17,Faisal Shah,faisal.shah@gmail.com,0301-2038068,Rawalpindi,shalwar kameez,4,3812,Credit Card
+ORD-1165,2025-05-07,Sana Ali,sana.ali@gmail.com,03454864570,Lahore,KITCHEN SET,4,"Rs. 6,922",JazzCash
+ORD-1311,08/04/2025,Tariq Tariq,tariq.tariq@gmail.com,,ISLAMABAD ,sunglasses,0,2007,JazzCash
+ORD-1430,17 Oct 2024,Omar Ali,omar.ali@gmail.com,03451862877,KARACHI ,lawn suit,5," 3,175.00",Easypaisa
+ORD-1273,2025-08-13,Laiba Nawaz,laiba.nawaz@gmail.com,03454176986,RWP,Wrist Watch,0," 5,374.00",JazzCash
+ORD-1734,05/01/2024,Bilal Rana,bilal.rana@gmail.com,0321 3147879,Lahore ,Bluetooth Headphones,2,2380,Credit Card
+ORD-1335,27/03/2024,Muhammad Iqbal,muhammad.iqbal@gmail.com,03459807400,Lahore ,wrist watch,3,"Rs.5,347 ",JazzCash
+ORD-1473,3 May 2024,Noor Shah,noor.shah@gmail.com,03455111205,rawalpindi,Shalwar Kameez,5,"Rs. 3,864",Credit Card
+ORD-1755,15 Mar 2024,Ali Siddiqui,ali.siddiqui@gmail.com,0321 4338168,Rawalpindi,water bottle,2,734,Cash on Delivery
+ORD-1580,22 Nov 2024,Bilal Asif,bilal.asif@gmail.com,0301-9724962,Khi,kitchen set,5,6876,Bank Transfer
+ORD-1660,2024-04-06,Fatima Ahmed,,0301-8723303,ISB,Cricket Bat,1,"Rs. 4,129",Bank Transfer
+ORD-1187,2024-06-25,Saad Chaudhry,saad.chaudhry@gmail.com,0301-3645741,ISLAMABAD ,School Bag,5,"Rs. 1,877",
+ORD-1659,2024-11-19,Yasir Ali,yasir.ali@gmail.com,0321 1403155,KARACHI ,Wireless Mouse,5,  Rs. 799  ,JazzCash
+ORD-1138,08/12/2025,Saad Shah,saad.shah@gmail.com,0321 7014583,Rawalpindi ,shalwar kameez,2,"Rs. 3,889",Credit Card
+ORD-1124,2024-04-20,Mahnoor Malik,mahnoor.malik@gmail.com,0321 9019324,Rawalpindi ,Lawn Suit,3,"Rs. 3,115",Credit Card
+ORD-1223,16/09/2024,Iqra Khan,iqra.khan@gmail.com,0333-6920923,Rawalpindi,Charger Cable,5,  Rs. 541  ,Credit Card
+ORD-1702,11/01/2024,Kiran Farooq,kiran.farooq@gmail.com,0321 3120959,Lahore ,Sneakers,5," 6,404.00",Cash on Delivery
+ORD-1401,02/06/2025,Omar Rana,omar.rana@gmail.com,03457417663,Rawalpindi ,  backpack  ,2,"Rs. 2,952",Credit Card
+ORD-1900,09/02/2025,Sana Raza,sana.raza@gmail.com,,rwp,wireless mouse,2, 804.00,Bank Transfer
+ORD-1468,2024-04-08,Hamza Akhtar,hamza.akhtar@gmail.com,03455829008,KHI,shalwar kameez,4," 3,821.00",Cash on Delivery
+ORD-1243,16/08/2024,Fatima Ali,fatima.ali@gmail.com,0333-9923876,  KHI  ,sneakers,1," 6,448.00",Bank Transfer
+ORD-1026,21/08/2025,Mahnoor Abbas,mahnoor.abbas@gmail.com,0321 1289293,karachi,power bank,5,3094,Credit Card
+ORD-1639,04/08/2025,Hira Khan,hira.khan@gmail.com,0321 3522295,ISB,shalwar kameez,5," 3,801.00",Credit Card
+ORD-1052,2025-11-27,Yasir Zahra,yasir.zahra@gmail.com,0321 3456926,Pindi,sneakers,4,"Rs.6,518 ",Credit Card
+ORD-1607,2025-12-24,Ali Abbas,ali.abbas@gmail.com,0301-9213276,ISB,Tea Set,5,"Rs. 2,721",Easypaisa
+ORD-1358,2024-06-17,Laiba Khan,laiba.khan@gmail.com,0301-4967894,Khi,cricket bat,4,"Rs.4,121 ",JazzCash
+ORD-1132,04/02/2025,Usman Mehmood,usman.mehmood@gmail.com,,Lahore ,Table Lamp,5,1805,JazzCash
+ORD-1818,2024-02-05,Faisal Siddiqui,faisal.siddiqui@gmail.com,03451193413,Khi,Lawn Suit,2," 3,297.00",Easypaisa
+ORD-1973,16 Apr 2024,Ali Asif,ali.asif@gmail.com,03457474375,KARACHI ,SNEAKERS,-1,6475,JazzCash
+ORD-1588,25 Aug 2024,Hira Asif,hira.asif@gmail.com,0333-4541028,lhr,wireless mouse,5,901,Credit Card
+ORD-1012,20 May 2025,Zainab Butt,zainab.butt@gmail.com,0321 1131249,Lahore,Bed Sheet,5,"  Rs. 2,339  ",Credit Card
+ORD-1022,2024-05-13,Sadia Butt,sadia.butt@gmail.com,0333-6662319,KARACHI ,Tea Set,4,"Rs.2,654 ",Cash on Delivery
+ORD-1897,24/06/2024,Noor Butt,noor.butt@gmail.com,03457674976,Lahore ,Table Lamp,4,"Rs. 1,734",Cash on Delivery
+ORD-1095,12/02/2024,Danish Siddiqui,danish.siddiqui@gmail.com,03455896386,Karachi,Kurti,5,1812,JazzCash
+,04/03/2024,Sana Hussain,sana.hussain@gmail.com,03459158591,LAHORE,Cricket Bat,4,4172,Cash on Delivery
+ORD-1220,2024-02-28,  Fatima Khan  ,fatima.khan@gmail.com,0333-8242984,Khi,bed sheet,5,"Rs.2,354 ",Bank Transfer
+ORD-1698,2024-08-18,Tariq Tariq,tariq.tariq@gmail.com,0301-7691144,  lhr  ,Wrist Watch,4,5407,Easypaisa
+ORD-1812,not a date,Ahmed Mehmood,ahmed.mehmood@gmail.com,0321 4944272,KHI,Lawn Suit,5,3286,Credit Card
+ORD-1157,2025-11-25,Faisal Ali,,0301-8117053,Rawalpindi,LED BULB PACK,3,Rs. 859,Cash on Delivery
+ORD-1859,9 May 2024,Maryam Abbas,maryam.abbas@gmail.com,0333-3822234,Lahore ,Power Bank,2,"Rs.3,128 ",Credit Card
+ORD-1304,2024-06-02,Laiba Tariq,laiba.tariq@gmail.com,0301-4507886,lhr,POWER BANK,2,"Rs. 3,141",Credit Card
+ORD-1687,16/07/2025,Ayesha Chaudhry,ayesha.chaudhry@gmail.com,0333-2327617,Karachi,Table Lamp,3,"Rs. 1,764",Bank Transfer
+ORD-1776,24/07/2024,Hamza Rana,hamza.rana@gmail.com,0301-9945913,LAHORE,shalwar kameez,5,"  Rs.3,742  ",Credit Card
+ORD-1878,17/10/2024,Sana Hussain,sana.hussain@gmail.com,0301-2419986,Islamabad,Shalwar Kameez,3,"Rs. 3,776",Bank Transfer
+ORD-1587,1 Mar 2025,Kiran Asif,kiran.asif@gmail.com,03452563910,lahore,table lamp,2,1711,Bank Transfer
+ORD-1899,2024-05-09,Usman Shah,usman.shah@gmail.com,03453749208,  Khi  ,Table Lamp,5,"Rs. 1,817",JazzCash
+ORD-1195,24 Nov 2024,Tariq Tariq,tariq.tariq@gmail.com,03454725978,Lahore ,cricket bat,3,4121,Cash on Delivery
+ORD-1378,2024-06-10,Noor Asif,noor.asif@gmail.com,0321 1671305,islamabad,Sunglasses,4,"Rs.2,024 ",JazzCash
+ORD-1252,2025-03-25,Hassan Rana,hassan.rana@gmail.com,0333-6305130,Lahore,LED BULB PACK,3,Rs. 886,Credit Card
+ORD-1491,2025-06-14,Amna Akhtar,amna.akhtar@gmail.com,0333-7037423,Isb,sneakers,4,  6507  ,Cash on Delivery
+ORD-1925,2024-02-14,Sadia Siddiqui,sadia.siddiqui@gmail.com,03454667999,Rawalpindi,wrist watch,4,5393,JazzCash
+,22 Oct 2025,Hira Iqbal,hira.iqbal@gmail.com,03459010436,Khi,SCHOOL BAG,2," 1,945.00",Bank Transfer
+ORD-1010,7 May 2024,Tariq Chaudhry,tariq.chaudhry@gmail.com,03451841248,Rawalpindi,Cricket Bat,1,"Rs. 4,147",Cash on Delivery
+ORD-1789,2025-06-15,Yasir Akhtar,yasir.akhtar@gmail.com,0321 9225504,ISB,sunglasses,2,2018,Credit Card
+ORD-1228,2025-03-09,Saad Raza,saad.raza@gmail.com,0333-5636946,lahore,Kurti,3,"Rs. 1,948",Bank Transfer
+ORD-1421,2025-11-24,Iqra Akhtar,iqra.akhtar@gmail.com,,Khi,WATER BOTTLE,1,Rs. 762,Credit Card
+ORD-1125,5 Jun 2024,Saad Hussain,saad.hussain@gmail.com,0333-6323132,Pindi,  Shalwar Kameez  ,2,"Rs. 3,796",Easypaisa
+ORD-1397,2024-01-05,Ayesha Khan,ayesha.khan@gmail.com,0301-6416675,Pindi,Power Bank,3," 3,137.00",Cash on Delivery
+,11 Dec 2024,Faisal Nawaz,faisal.nawaz@gmail.com,0333-7802999,Isb,Tea Set,2,2685,JazzCash
+ORD-1595,2024-10-26,Iqra Abbas,iqra.abbas@gmail.com,0333-6235467,Islamabad,shalwar kameez,3," 3,870.00",JazzCash
+ORD-1797,2025-05-22,Sadia Hussain,sadia.hussain@gmail.com,0321 9872941,ISB,MOBILE COVER,1,657,Easypaisa
+ORD-1718,23 Apr 2024,Ayesha Ali,ayesha.ali@gmail.com,0321 4035544, islamabad,Sneakers,2,"Rs. 6,417",Credit Card
+ORD-1242,2024-10-02,Ayesha Iqbal,ayesha.iqbal@gmail.com,0333-4434507,rwp,sneakers,4," 6,588.00",Credit Card
+ORD-1779,9 Sep 2024,Hira Iqbal,hira.iqbal@gmail.com,03458247643,ISB,Wrist Watch,1,"Rs. 5,467",Bank Transfer
+ORD-1174,2024-08-11,  Bilal Ali  ,bilal.ali@gmail.com,0321 4066614,Pindi,bed sheet,3,"Rs. 2,352",JazzCash
+ORD-1928,2024-11-16,Ayesha Tariq,ayesha.tariq@gmail.com,03459168044,Lahore,Wrist Watch,2,"Rs.5,451 ",JazzCash
+ORD-1622,10 Dec 2024,Bilal Chaudhry,bilal.chaudhry@gmail.com,03454585320,lhr,Charger Cable,2,Rs. 364,Credit Card
+ORD-1003,2024-04-22,Hira Raza,hira.raza@gmail.com,0321 3871230,Khi,sneakers,5,"Rs.6,456 ",Cash on Delivery
+ORD-1848,20 Jun 2024,Hassan Mehmood,hassan.mehmood@gmail.com,03457635778, islamabad,led bulb pack,4,Rs. 945,Bank Transfer
+ORD-1756,15 Jan 2024,Kiran Siddiqui,kiran.siddiqui@gmail.com,0321 9026020,islamabad,sunglasses,3,"Rs. 2,053",JazzCash
+ORD-1577,05/02/2024,Maryam Rana,maryam.rana@gmail.com,0321 2004736,Lahore,TEA SET,3,2806,Credit Card
+ORD-1541,14/07/2024,Laiba Rana,laiba.rana@gmail.com,0321 6002580,Lahore,wrist watch,4,"Rs. 5,320",JazzCash
+ORD-1962,16/04/2024,Faisal Khan,faisal.khan@gmail.com,0333-5962045,Khi,Kitchen Set,2,"Rs.6,882 ",Cash on Delivery
+ORD-1385,4 Jun 2025,Hira Abbas,hira.abbas@gmail.com,0321 8187084,Khi,backpack,4,"Rs. 2,962",
+ORD-1798,2025-08-25,,iqra.nawaz@gmail.com,0333-2877132,karachi,School Bag,1,"Rs. 1,966",JazzCash
+ORD-1251,19/06/2025,Mahnoor Ali,mahnoor.ali@gmail.com,0333-8986637,ISLAMABAD ,school bag,1,"Rs. 1,887",JazzCash
+ORD-1548,1 Feb 2025,  Kiran Tariq  ,kiran.tariq@gmail.com,0333-5600838,Khi,Lawn Suit,2,"Rs. 3,124",JazzCash
+ORD-1719,11/06/2025,Danish Siddiqui,danish.siddiqui@gmail.com,0321 6250385,Isb,LED Bulb Pack,1,"Rs. 1,031",Easypaisa
+ORD-1322,2025-03-14,Tariq Farooq,tariq.farooq@gmail.com,0301-8249042,Karachi,water bottle,2, 720.00,Credit Card
+ORD-1050,7 May 2024,Rabia Malik,rabia.malik@gmail.com,0301-5286905,Khi,  wireless mouse  ,4,Rs.886 ,Credit Card
+ORD-1074,02/12/2024,Shahid Mehmood,shahid.mehmood@gmail.com,0321 9795159,ISB,Table Lamp,1,"Rs. 1,698",Easypaisa
+ORD-1944,23/04/2025,Ayesha Iqbal,ayesha.iqbal@gmail.com,0321 5107786,karachi,kitchen set,4,"Rs. 6,976",
+ORD-1934,2025-06-07,Danish Rana,danish.rana@gmail.com,0333-1234277,RWP,SUNGLASSES,4,"Rs. 2,108",JazzCash
+ORD-1686,22/12/2024,  Shahid Butt  ,shahid.butt@gmail.com,03452129648,Islamabad,backpack,3," 2,981.00",Cash on Delivery
+ORD-1583,2024-08-06,Laiba Ahmed,laiba.ahmed@gmail.com,0301-5889267,Rawalpindi ,bluetooth headphones,1,"Rs. 2,499",Cash on Delivery
+ORD-1616,2024-02-02,Noor Rana,noor.rana@gmail.com,0301-1788304,ISLAMABAD ,Tea Set,3,"Rs. 2,814",Bank Transfer
+ORD-1046,2024-04-14,Amna Shah,amna.shah@gmail.com,0333-7979148,KARACHI ,Backpack,3,"Rs.2,839 ",Bank Transfer
+ORD-1099,2024-11-22,Noor Ali,noor.ali@gmail.com,0301-1743175,Islamabad,kurti,5,1941,Credit Card
+ORD-1518,24 Nov 2024,Nida Mehmood,nida.mehmood@gmail.com,03457939725,lahore,Wrist Watch,4,5364,Bank Transfer
+ORD-1951,26/09/2025,  Sadia Khan  ,sadia.khan@gmail.com,03453223316,LAHORE,tea set,4,"Rs. 2,828",Credit Card
+ORD-1246,2024-08-09,Fatima Asif,fatima.asif@gmail.com,0321 1581986,Lahore ,TABLE LAMP,-2,"Rs. 1,786",Cash on Delivery
+ORD-1150,2024-02-28,Ali Akhtar,ali.akhtar@gmail.com,, islamabad,LED Bulb Pack,5,Rs.881 ,Bank Transfer
+ORD-1550,6 Jul 2024,Fatima Chaudhry,,03455723937,Rawalpindi ,backpack,3,"Rs. 2,848",Bank Transfer
+ORD-1071,15 Sep 2024,Mahnoor Khan,mahnoor.khan@gmail.com,0333-1816348,KHI,Lawn Suit,4,3173,Cash on Delivery
+ORD-1696,8 Dec 2024,Omar Ali,omar.ali@gmail.com,0301-5854705,KARACHI ,WRIST WATCH,5,"Rs. 5,464",Easypaisa
+ORD-1842,06/08/2024,Omar Mehmood,omar.mehmood@gmail.com,0321 8268414,  islamabad  ,power bank,3,"Rs. 3,066",Easypaisa
+ORD-1471,2025-09-13,Kiran Asif,kiran.asif@gmail.com,03455803038,  rawalpindi  ,KITCHEN SET,1,"Rs.6,936 ",Bank Transfer
+ORD-1646,2025-06-19,Fatima Shah,fatima.shah@gmail.com,03454526333,Lahore,kitchen set,4,"Rs. 6,827",Easypaisa
+ORD-1280,11 Sep 2024,Faisal Siddiqui,faisal.siddiqui@gmail.com,0301-4761958,Lahore ,LAWN SUIT,4,"Rs. 3,176",JazzCash
+ORD-1211,05/11/2024,Kiran Chaudhry,kiran.chaudhry@gmail.com,0301-8727886,lhr,Charger Cable,3,492,JazzCash
+ORD-1949,28/07/2025,Fatima Ahmed,fatima.ahmed@gmail.com,0301-2997662,Rawalpindi ,kitchen set,2,6866,Easypaisa
+ORD-1279,10/07/2024,Ahmed Shah,ahmed.shah@gmail.com,03459235014,lhr,tea set,1,2744,Bank Transfer
+ORD-1830,2024-03-13,Amna Hussain,amna.hussain@gmail.com,0333-4650480, islamabad,BACKPACK,3,"Rs. 3,000",JazzCash
+ORD-1690,10/11/2024,Yasir Iqbal,yasir.iqbal@gmail.com,0321 9208843,karachi,LED Bulb Pack,4,Rs.940 ,Credit Card
+ORD-1049,3 Oct 2025,Hira Farooq,hira.farooq@gmail.com,0333-1834876,Khi,SHALWAR KAMEEZ,4,"Rs. 3,806",Credit Card
+ORD-1978,24/08/2024,Tariq Abbas,tariq.abbas@gmail.com,,lhr,School Bag,4,"Rs. 2,003",Credit Card
+ORD-1464,4 Jun 2025,Shahid Chaudhry,,0321 9920640,ISLAMABAD ,Shalwar Kameez,5,"Rs. 3,766",Credit Card
+ORD-1410,2024-02-25,  Noor Abbas  ,noor.abbas@gmail.com,0321 5070918,Lahore,Wireless Mouse,4,782,Cash on Delivery
+ORD-1627,15 Dec 2024,Maryam Mehmood,maryam.mehmood@gmail.com,0333-8058810,Karachi,Tea Set,3,2687,Easypaisa
+ORD-1324,2024-09-22,Mahnoor Butt,,0321 3353101,Rawalpindi,Lawn Suit,2,"Rs. 3,175",Bank Transfer
+ORD-1175,16 Jun 2025,Sadia Chaudhry,sadia.chaudhry@gmail.com,0333-4068080,karachi,Sneakers,2,6413,Bank Transfer
+ORD-1057,12/07/2024,Laiba Raza,laiba.raza@gmail.com,0321 8452417,Rawalpindi ,Sunglasses,4,"Rs. 2,049",Credit Card
+ORD-1598,2025-09-26,Ayesha Nawaz,ayesha.nawaz@gmail.com,0301-6604644,karachi,Tea Set,2,"Rs.2,693 ",Credit Card
+ORD-1318,10 Mar 2025,Ahmed Zahra,ahmed.zahra@gmail.com,0321 9385256,Khi,Cricket Bat,4,"Rs.4,295 ",Credit Card
+ORD-1635,16/08/2024,Imran Rana,imran.rana@gmail.com,0321 7307916,Karachi,Shalwar Kameez,5,"Rs. 3,775",Credit Card
+ORD-1036,20/06/2024,Usman Ali,usman.ali@gmail.com,0333-9952696,KHI,charger cable,1,410,Easypaisa
+ORD-1569,13 Dec 2024,Nida Butt,nida.butt@gmail.com,03454441489,KHI,sunglasses,1,2127,Bank Transfer
+ORD-1173,2025-08-25,Ali Butt,ali.butt@gmail.com,03451458868,ISLAMABAD ,water bottle,2,Rs.823 ,Easypaisa
+ORD-1574,2024-07-05,Zainab Akhtar,zainab.akhtar@gmail.com,03457627284,KHI,bluetooth headphones,5,"Rs.2,497 ",Bank Transfer
+ORD-1980,2024-01-09,Faisal Ali,faisal.ali@gmail.com,0333-7458591, islamabad,bluetooth headphones,3,2398,Cash on Delivery
+ORD-1983,12 Apr 2024,Hamza Ahmed,hamza.ahmed@gmail.com,0321 9542620,Khi,Bed Sheet,1," 2,419.00",Bank Transfer
+ORD-1387,2024-11-09,Sana Rana,sana.rana@gmail.com,0301-7957788,Islamabad,wrist watch,3,"Rs.5,432 ",Credit Card
+ORD-1490,2024-03-15,Noor Shah,noor.shah@gmail.com,03454499464,Isb,SNEAKERS,2,"  Rs.6,452  ",Credit Card
+ORD-1007,2024-11-21,Amna Shah,amna.shah@gmail.com,0321 8574680,ISLAMABAD ,wrist watch,5,5358,Cash on Delivery
+ORD-1182,2024-08-18,Faisal Abbas,,03457136825,lahore,wrist watch,1,"  Rs.5,433  ",JazzCash
+ORD-1011,07/05/2024,Saad Mehmood,saad.mehmood@gmail.com,0321 5004485,Lahore ,kitchen set,1,6802,Credit Card
+ORD-1984,26/03/2024,Muhammad Khan,muhammad.khan@gmail.com,03453999254,Khi,LED Bulb Pack,2,Rs. 915,Easypaisa
+ORD-1778,2025-02-18,Rabia Chaudhry,rabia.chaudhry@gmail.com,0333-3506135,Islamabad,mobile cover,1,Rs. 723,
+ORD-1281,22/08/2024,Danish Siddiqui,danish.siddiqui@gmail.com,0301-5251016, islamabad,Backpack,2,"Rs.2,846 ",Cash on Delivery
+ORD-1261,2025-01-13,Mahnoor Abbas,mahnoor.abbas@gmail.com,0301-7338393,ISB,tea set,3,"Rs.2,739 ",Credit Card
+ORD-1058,2025-08-28,Usman Nawaz,usman.nawaz@gmail.com,,Rawalpindi ,BLUETOOTH HEADPHONES,5,"Rs.2,387 ",Cash on Delivery
+ORD-1946,17 May 2025,Ahmed Shah,ahmed.shah@gmail.com,03457939248,lhr,  WATER BOTTLE  ,5,754,Cash on Delivery
+ORD-1383,23/03/2025,Mahnoor Chaudhry,mahnoor.chaudhry@gmail.com,,LAHORE,bed sheet,4,  2337  ,Easypaisa
+ORD-1815,1 Dec 2025,Iqra Ahmed,iqra.ahmed@gmail.com,0321 9505975,KHI,Mobile Cover,3,Rs. 550,Bank Transfer
+ORD-1355,2024-05-09,Ayesha Farooq,,0301-7603872,KHI,Wrist Watch,1,"  Rs. 5,391  ",Bank Transfer
+ORD-1860,2025-10-02,Imran Ahmed,imran.ahmed@gmail.com,03459652307,Lahore,Backpack,1,"Rs. 2,952",Credit Card
+ORD-1999,11/07/2024,Maryam Hussain,maryam.hussain@gmail.com,,Lahore,SUNGLASSES,4,2020,Easypaisa
+ORD-1002,2024-07-04,Muhammad Asif,muhammad.asif@gmail.com,0301-6770619,Karachi,Kurti,5,1842,Cash on Delivery
+ORD-1500,2024-11-14,Zainab Tariq,zainab.tariq@gmail.com,0321 5170367,lahore,Water Bottle,1,Rs.835 ,JazzCash
+ORD-1873,22 Sep 2024,Faisal Raza,faisal.raza@gmail.com,0301-9129449,lahore,mobile cover,-2,605,Cash on Delivery
+ORD-1669,2024-07-27,Hamza Nawaz,hamza.nawaz@gmail.com,0321 2074992,Karachi,backpack,3,2903,Cash on Delivery
+ORD-1579,6 Feb 2024,Saad Nawaz,saad.nawaz@gmail.com,03454675794,Pindi,LED BULB PACK,1,1021,Easypaisa
+ORD-1141,2024-01-22,Ahmed Asif,ahmed.asif@gmail.com,0321 4796108,Isb,KITCHEN SET,3,"Rs. 6,842",Cash on Delivery
+ORD-1368,25/08/2024,Sadia Ali,sadia.ali@gmail.com,03456565947,rawalpindi,led bulb pack,3,  1010  ,Cash on Delivery
+ORD-1028,16/08/2024,Ayesha Khan,ayesha.khan@gmail.com,0301-4093109,Isb,TABLE LAMP,5,"Rs.1,811 ",JazzCash
+ORD-1117,2024-04-18,Usman Khan,usman.khan@gmail.com,0333-1024528,islamabad,BACKPACK,2,2907,Cash on Delivery
+ORD-1924,2025-02-24,Bilal Iqbal,bilal.iqbal@gmail.com,0321 8555354,Pindi,Bed Sheet,3,2391,Easypaisa
+ORD-1446,23/08/2024,Mahnoor Asif,mahnoor.asif@gmail.com,03452300308,Rawalpindi,power bank,1,"Rs. 3,042",Cash on Delivery
+ORD-1851,02/08/2024,Ahmed Farooq,ahmed.farooq@gmail.com,0321 4326490,KARACHI ,bed sheet,5,"Rs. 2,314",Bank Transfer
+ORD-1986,2024-08-03,Ahmed Akhtar,ahmed.akhtar@gmail.com,0321 3374916,LAHORE,BLUETOOTH HEADPHONES,1,"Rs.2,439 ",Bank Transfer
+ORD-1454,11 Jan 2025,Sadia Shah,sadia.shah@gmail.com,0301-6309658,Khi,School Bag,1,"Rs. 1,866",Credit Card
+ORD-1330,2025-03-07,Hassan Shah,hassan.shah@gmail.com,0301-3913796,Khi,bluetooth headphones,2,2412,Credit Card
+ORD-1078,2 Mar 2024,Iqra Malik,iqra.malik@gmail.com,0301-7660463,ISLAMABAD ,Tea Set,1,"Rs. 2,735",Credit Card
+ORD-1938,2024-01-11,Sadia Ahmed,sadia.ahmed@gmail.com,0333-3954480,karachi,Mobile Cover,1,Rs.719 ,Cash on Delivery
+ORD-1536,2024-08-05,Sadia Iqbal,sana@.com,0333-1410703,karachi,sunglasses,1,"Rs.2,111 ",
+ORD-1688,2024-04-14,Ali Tariq,ali.tariq@gmail.com,0333-1806878,Rawalpindi ,Charger Cable,5,Rs. 394,Cash on Delivery
+ORD-1564,2024-06-10,Noor Tariq,noor.tariq@gmail.com,0333-7904482,karachi,Table Lamp,2,"Rs.1,847 ",JazzCash
+ORD-1279,10/07/2024,Ahmed Shah,ahmed.shah@gmail.com,03459235014,lhr,tea set,1,2744,Bank Transfer
+ORD-1101,2024-09-06,Amna Tariq,,0321 8751982,Pindi,Kitchen Set,4,"Rs.6,807 ",JazzCash
+ORD-1654,07/04/2025,Zainab Ali,zainab.ali@gmail.com,0321 4123052,rawalpindi,Sunglasses,5,"Rs. 2,157",Bank Transfer
+ORD-1160,22 Mar 2024,Rabia Nawaz,rabia.nawaz@gmail.com,0301-1912484,Lahore,led bulb pack,5, 974.00,Easypaisa
+ORD-1715,7 Aug 2024,  Faisal Zahra  ,faisal.zahra@gmail.com,0321 5279932,Lahore,WIRELESS MOUSE,3,797,JazzCash
+ORD-1501,10 Aug 2025,Rabia Chaudhry,rabia.chaudhry@gmail.com,0333-2181161,Isb,Power Bank,3,3028,Bank Transfer
+ORD-1516,7 Jan 2025,Laiba Farooq,laiba.farooq@gmail.com,0301-6152615,ISLAMABAD ,bluetooth headphones,3,"Rs. 2,487",Bank Transfer
+ORD-1055,2025-11-13,Hassan Asif,hassan.asif@gmail.com,0333-2367376,Lahore ,kurti,1,1829,Easypaisa
+ORD-1748,12 Jul 2025,Iqra Mehmood,iqra.mehmood@gmail.com,0333-5160979,LAHORE,Shalwar Kameez,3,"Rs. 3,881",Cash on Delivery
+ORD-1145,11/11/2024,Sadia Malik,sadia.malik@gmail.com,0321 2593809,Rawalpindi ,wrist watch,4,"Rs. 5,459",Cash on Delivery
+ORD-1438,16 Mar 2024,Sana Shah,sana.shah@gmail.com,0301-9333686,Rawalpindi,MOBILE COVER,4,692,JazzCash
+ORD-1863,10 Jan 2024,Fatima Butt,fatima.butt@gmail.com,0333-8187437,islamabad,Bed Sheet,-1," 2,368.00",Credit Card
+ORD-1522,2025-01-27,Ahmed Iqbal,ahmed.iqbal@gmail.com,0301-3007261,KHI,Wireless Mouse,3,925,Bank Transfer
+ORD-1166,17 Mar 2024,Usman Malik,usman.malik@gmail.com,03454633834,Khi,tea set,4,"Rs. 2,803",Credit Card
+ORD-1219,15/03/2025,Faisal Khan,faisal.khan@gmail.com,0333-4282741,lhr,Cricket Bat,3,"Rs.4,211 ",Easypaisa
+ORD-1463,2024-08-26,Zainab Iqbal,zainab.iqbal@gmail.com,0333-1205092,rwp,KITCHEN SET,4,6802,Bank Transfer
+ORD-1676,2025-07-04,Ayesha Nawaz,ayesha.nawaz@gmail.com,03453970058,lhr,Lawn Suit,3,"  Rs. 3,285  ",Cash on Delivery
+ORD-1348,14 Mar 2025,Danish Farooq,danish.farooq@gmail.com,,karachi,Sneakers,3," 6,533.00",Easypaisa
+ORD-1400,2024-07-07,Hamza Akhtar,hamza.akhtar@gmail.com,0321 3754757,Karachi,Kitchen Set,2," 6,804.00",JazzCash
+ORD-1130,12 Nov 2024,Fatima Ahmed,fatima.ahmed@gmail.com,03457494562,KHI,Kurti,4,"Rs. 1,826",Cash on Delivery
+ORD-1620,2025-06-23,Muhammad Rana,muhammad.rana@gmail.com,0301-4722508,KHI,MOBILE COVER,1,  Rs. 689  ,JazzCash
+ORD-1935,3 Jun 2024,Maryam Shah,maryam.shah@gmail.com,03459076234,Pindi,table lamp,1,"Rs.1,774 ",Cash on Delivery
+ORD-1118,05/09/2024,Hamza Ali,,0321 2255447,Rawalpindi ,table lamp,3,"Rs.1,750 ",Easypaisa
+ORD-1814,26 May 2025,  Usman Khan  ,usman.khan@gmail.com,0333-7090445,Rawalpindi ,LED BULB PACK,1,Rs. 964,Credit Card
+ORD-1151,2024-12-19,Saad Chaudhry,saad.chaudhry@gmail.com,03456399642,KHI,Kitchen Set,2,"Rs. 6,870",Easypaisa
+ORD-1418,20 Jun 2024,Saad Chaudhry,saad.chaudhry@gmail.com,03458172456,ISB,kitchen set,5,"Rs. 6,876",Bank Transfer
+ORD-1017,2025-01-10,  Saad Farooq  ,saad.farooq@gmail.com,03458411939,rwp,WATER BOTTLE,2,Rs. 818,Credit Card
+ORD-1329,21 Jun 2024,Amna Asif,amna.asif@gmail.com,0301-1664503,Pindi,cricket bat,2,  4152  ,JazzCash
+ORD-1880,2025-12-21,Maryam Khan,maryam.khan@gmail.com,0321 4064382,ISB,Shalwar Kameez,4,3809,Cash on Delivery
+ORD-1761,2024-09-15,Omar Nawaz,omar.nawaz@gmail.com,0321 7051819,Isb,power bank,-2,"Rs.3,175 ",Credit Card
+ORD-1901,5 Jun 2025,Hassan Asif,hassan.asif@gmail.com,0301-1966014,rwp,Mobile Cover,1,Rs. 557,Bank Transfer
+ORD-1496,16/10/2024,Zainab Iqbal,zainab.iqbal@gmail.com,0321 4149893,KHI,shalwar kameez,4,"Rs.3,730 ",Credit Card
+ORD-1600,05/04/2025,Imran Mehmood,,03452211302,rawalpindi,kurti,1,"Rs. 1,897",JazzCash
+ORD-1161,12 Oct 2025,Maryam Mehmood,maryam.mehmood@gmail.com,0321 3829301,Pindi,Cricket Bat,4,"Rs.4,170 ",JazzCash
+ORD-1711,12 Mar 2025,Ayesha Asif,ayesha.asif@gmail.com,03451536713,  Lahore  ,LED Bulb Pack,4,Rs.875 ,JazzCash
+ORD-1087,24/10/2024,Rabia Malik,rabia.malik@gmail.com,0333-4504577,islamabad,Lawn Suit,1," 3,291.00",Bank Transfer
+ORD-1231,13/01/2025,Maryam Shah,maryam.shah@gmail.com,03457027401, islamabad,TEA SET,2,"Rs. 2,685",Cash on Delivery
+ORD-1382,2025-07-09,Fatima Shah,fatima.shah@gmail.com,0333-3377967,Karachi,wireless mouse,4,857,Easypaisa
+ORD-1630,12/07/2025,Hassan Abbas,hassan.abbas@gmail.com,03459085428, islamabad,  Water Bottle  ,2,Rs. 846,Credit Card
+ORD-1738,18 May 2025,Hassan Chaudhry,hassan.chaudhry@gmail.com,03456441049,lahore,backpack,2," 2,976.00",JazzCash
+ORD-1255,2024-11-12,Muhammad Mehmood,muhammad.mehmood@gmail.com,0321 5653591,rwp,LED Bulb Pack,1,Rs.998 ,Credit Card
+ORD-1841,14/01/2024,Omar Nawaz,omar.nawaz@gmail.com,0321 8559426,Isb,Charger Cable,4,Rs. 549,Easypaisa
+ORD-1663,8 Feb 2024,Shahid Mehmood,shahid.mehmood@gmail.com,03454200361,lhr,charger cable,-1,Rs. 449,JazzCash
+ORD-1208,2024-07-06,Noor Ali,noor.ali@gmail.com,0301-5771113,ISLAMABAD ,bluetooth headphones,4,"Rs.2,367 ",Credit Card
+ORD-1534,17/07/2025,Faisal Mehmood,faisal.mehmood@gmail.com,0321 8155873, islamabad,Wrist Watch,3,"Rs.5,372 ",Cash on Delivery
+ORD-1088,17 Jun 2024,Faisal Zahra,faisal.zahra@gmail.com,0321 2654371,LAHORE,WRIST WATCH,5,"Rs.5,356 ",Cash on Delivery
+ORD-1199,2024-10-18,Danish Hussain,danish.hussain@gmail.com,0301-4336572,rwp,shalwar kameez,4,"Rs.3,800 ",Cash on Delivery
+ORD-1265,19/07/2025,Hamza Nawaz,hamza.nawaz@gmail.com,03457111514,rawalpindi,bed sheet,3,2411,Cash on Delivery
+ORD-1920,13/10/2024,Omar Ali,omar.ali@gmail.com,0301-4026722,islamabad,Cricket Bat,5,4233,Cash on Delivery
+ORD-1293,22 May 2024,Rabia Tariq,,0301-3348331,lhr,Sneakers,3,"Rs. 6,516",Bank Transfer
+ORD-1969,2025-07-03,Hira Raza,hira.raza@gmail.com,0301-3686384,Karachi,Charger Cable,-2,Rs. 365,JazzCash
+ORD-1729,20 Dec 2024,Sadia Nawaz,sadia.nawaz@gmail.com,0333-8229436,Rawalpindi,water bottle,3,Rs. 744,Cash on Delivery
+ORD-1825,2024-01-01,Fatima Ali,fatima.ali@gmail.com,03452794118,ISB,Lawn Suit,5,"Rs. 3,206",Cash on Delivery
+ORD-1340,2024-04-24,Zainab Asif,zainab.asif@gmail.com,03459968148, islamabad,water bottle,2,Rs.797 ,Credit Card
+ORD-1908,,Saad Zahra,saad.zahra@gmail.com,03456445335,KHI,water bottle,4, 699.00,Credit Card
+ORD-1066,2025-06-22,Yasir Butt,yasir.butt@gmail.com,0321 5871470,lhr,lawn suit,2,"Rs. 3,135",Bank Transfer
+ORD-1988,22/07/2025,Imran Farooq,imran.farooq@gmail.com,0321 8698947,ISB,cricket bat,3," 4,162.00",Cash on Delivery
+ORD-1621,25/10/2024,Sadia Malik,sadia.malik@gmail.com,03458746260,Islamabad,Lawn Suit,2," 3,106.00",
+ORD-1852,2024-12-18,Amna Rana,amna.rana@gmail.com,03453264516,Rawalpindi,Kitchen Set,3,6901,Credit Card
+ORD-1478,19 Aug 2024,Faisal Shah,faisal.shah@gmail.com,0333-4831434,Isb,Sneakers,3,"Rs. 6,529",Credit Card
+ORD-1388,13 Nov 2024,Fatima Mehmood,fatima.mehmood@gmail.com,0321 7763214,karachi,backpack,2,"  Rs. 2,929  ",Credit Card
+ORD-1758,04/07/2024,Tariq Chaudhry,tariq.chaudhry@gmail.com,0333-1839639,rwp,Shalwar Kameez,4,"Rs.3,739 ",Bank Transfer
+ORD-1380,17/07/2025,  Bilal Zahra  ,bilal.zahra@gmail.com,0321 1957285,ISLAMABAD ,lawn suit,5," 3,202.00",JazzCash
+ORD-1371,2024-06-05,Amna Nawaz,amna.nawaz@gmail.com,03459291408,Khi,Cricket Bat,3,"Rs.4,135 ",JazzCash
+ORD-1575,2025-07-13,Hira Farooq,no-email,0321 1400570,islamabad,KURTI,2," 1,865.00",JazzCash
+ORD-1904,2024-07-24,Kiran Zahra,kiran.zahra@gmail.com,0321 5483975,ISB,Water Bottle,5,Rs.828 ,Bank Transfer
+ORD-1262,2025-02-23,Sana Tariq,sana.tariq@gmail.com,0301-6115582,Lahore,WRIST WATCH,4,5445,Bank Transfer
+ORD-1253,28/09/2025,Laiba Abbas,laiba.abbas@gmail.com,0301-2912044,Rawalpindi,SCHOOL BAG,0,"Rs. 2,026",Bank Transfer
+ORD-1110,2025-02-04,  Sana Iqbal  ,sana.iqbal@gmail.com,0321 3300647,ISB,Lawn Suit,5,"Rs. 3,266",Easypaisa
+ORD-1244,10/01/2025,Sadia Shah,sadia.shah@gmail.com,03458048611,ISLAMABAD ,kitchen set,1,"Rs.6,859 ",Credit Card
+ORD-1957,25/12/2024,Ahmed Nawaz,ahmed.nawaz@gmail.com,0301-8589528,islamabad,lawn suit,1,"  Rs. 3,298  ",Easypaisa
+ORD-1567,22/01/2024,Laiba Hussain,user@@gmail.com,0333-6664086,karachi,backpack,5,2954,Easypaisa
+ORD-1802,9 Jul 2025,Iqra Chaudhry,iqra.chaudhry@gmail.com,0333-4075804,Isb,  Cricket Bat  ,2,"Rs. 4,147",Easypaisa
+ORD-1048,22 Oct 2024,Rabia Akhtar,,0333-4026879,LAHORE,bed sheet,2,"Rs.2,444 ",Cash on Delivery
+ORD-1376,21 Apr 2025,Shahid Farooq,shahid.farooq@gmail.com,03451752869,Islamabad,led bulb pack,3, 852.00,Easypaisa
+ORD-1305,1 Nov 2024,Yasir Rana,yasir.rana@gmail.com,03451032798,ISLAMABAD ,MOBILE COVER,4,Rs. 620,Credit Card
+ORD-1854,06/10/2025,Ali Ali,ali.ali@gmail.com,03453856168,  islamabad  ,WRIST WATCH,1," 5,367.00",Easypaisa
+ORD-1249,26/03/2024,Amna Siddiqui,amna.siddiqui@gmail.com,0321 7949018,Rawalpindi ,SUNGLASSES,5,"Rs. 2,085",Credit Card
+ORD-1189,11/04/2025,Ahmed Akhtar,ahmed.akhtar@gmail.com,0321 4185480,LAHORE,SNEAKERS,3,"Rs. 6,428",
+ORD-1379,2024-10-12,Maryam Raza,maryam.raza@gmail.com,03455327583,Lahore ,Lawn Suit,2," 3,131.00",Bank Transfer
+ORD-1149,2024-06-27,Iqra Shah,iqra.shah@gmail.com,0333-6569576,Karachi,sunglasses,2,"Rs. 2,000",Easypaisa
+ORD-1059,4 Jun 2024,,hassan.zahra@gmail.com,0333-3308538,karachi,Power Bank,4,3114,Cash on Delivery
+ORD-1156,12/11/2024,  Mahnoor Abbas  ,mahnoor.abbas@gmail.com,0301-5090740,KARACHI ,WIRELESS MOUSE,3, 756.00,Easypaisa
+ORD-1666,15/05/2024,Ali Chaudhry,ali.chaudhry@gmail.com,0301-2854892,islamabad,kurti,4,"Rs. 1,891",Bank Transfer
+ORD-1299,2024-07-22,Shahid Ali,shahid.ali@gmail.com,0333-1455856,Karachi,cricket bat,4,"Rs. 4,182",Cash on Delivery
+ORD-1896,12/01/2024,Laiba Hussain,laiba.hussain@gmail.com,0333-3163397,Lahore,shalwar kameez,5,"Rs. 3,783",Credit Card
+ORD-1093,5 Dec 2024,Kiran Abbas,,0301-2315798,karachi,Shalwar Kameez,3,"Rs.3,854 ",Credit Card
+ORD-1806,2024-04-14,Ahmed Butt,ahmed.butt@gmail.com,0321 4784652,Rawalpindi ,mobile cover,4,Rs. 553,JazzCash
+ORD-1515,16 Jan 2024,Laiba Iqbal,laiba.iqbal@gmail.com,03456377987,Rawalpindi ,bluetooth headphones,4,"Rs. 2,545",Bank Transfer
+ORD-1316,2024-02-04,Iqra Ali,iqra.ali@gmail.com,,LAHORE,Mobile Cover,3,Rs.598 ,JazzCash
+ORD-1993,27/09/2024,Fatima Malik,,0301-4939225,ISLAMABAD ,Table Lamp,5,"Rs. 1,661",JazzCash
+ORD-1902,2024-08-15,Noor Ahmed,noor.ahmed@gmail.com,03451566565,KARACHI ,  Charger Cable  ,1,Rs. 463,Credit Card
+ORD-1570,2024-07-09,Muhammad Shah,,0301-5876781,Pindi,Shalwar Kameez,4,"Rs.3,882 ",Bank Transfer
+ORD-1544,25 Feb 2024,Hassan Shah,hassan.shah@gmail.com,0301-5374737, islamabad,Sunglasses,2,"Rs. 2,122",JazzCash
+ORD-1235,20/03/2024,  Danish Butt  ,danish.butt@gmail.com,0333-2476750,Karachi,Backpack,2," 2,830.00",Cash on Delivery
+ORD-1945,5 Feb 2024,Omar Nawaz,omar.nawaz@gmail.com,03455997097,karachi,  table lamp  ,3,"Rs.1,686 ",JazzCash
+ORD-1221,22/08/2025,Hassan Khan,sana@.com,03457976896,KHI,cricket bat,5,4208,Bank Transfer
+ORD-1767,16/09/2025,Fatima Iqbal,fatima.iqbal@gmail.com,0333-5102900,Khi,tea set,4,"Rs. 2,841",Cash on Delivery
+ORD-1864,2024-03-24,Yasir Hussain,,0301-7883903,KHI,Bed Sheet,4,"Rs. 2,384",Easypaisa
+ORD-1905,11 Oct 2025,Nida Malik,nida.malik@gmail.com,03453397840,KARACHI ,table lamp,2,"Rs. 1,840",Credit Card
+ORD-1234,2025-06-18,Shahid Siddiqui,shahid.siddiqui@gmail.com,03452677182,Rawalpindi,  Tea Set  ,1,"Rs. 2,651",Cash on Delivery
+ORD-1452,24 Mar 2024,Yasir Shah,,0321 8416881,ISB,water bottle,1, 744.00,Credit Card
+ORD-1429,12/11/2024,Rabia Zahra,rabia.zahra@gmail.com,0301-5933559,  lahore  ,Shalwar Kameez,1,3727,Easypaisa
+ORD-1721,07/11/2024,Ali Nawaz,ali.nawaz@gmail.com,0333-2107950,Pindi,charger cable,2,  538  ,Cash on Delivery
+ORD-1828,2024-09-28,Sana Malik,sana.malik@gmail.com,0333-5811637,Lahore ,Sunglasses,5,"Rs. 2,008",Easypaisa
+ORD-1129,2024-02-01,Kiran Akhtar,kiran.akhtar@gmail.com,0333-8945197,Khi,CHARGER CABLE,3,373,Bank Transfer
+ORD-1147,2024-11-28,Danish Mehmood,danish.mehmood@gmail.com,03455170429,Lahore ,table lamp,5,"Rs. 1,806",JazzCash
+ORD-1553,22/04/2025,Ali Abbas,ali.abbas@gmail.com,0333-2961614,KHI,Tea Set,4,2706,Bank Transfer
+ORD-1927,2024-12-04,Tariq Nawaz,tariq.nawaz@gmail.com,0333-2381286,Isb,water bottle,1,Rs. 736,JazzCash
+ORD-1631,2025-01-28,Sadia Rana,sadia.rana@gmail.com,0301-3755581,KHI,mobile cover,4, 566.00,Cash on Delivery
+ORD-1338,28/02/2025,Noor Ahmed,noor.ahmed@gmail.com,03458972523,Rawalpindi,Wireless Mouse,3,754,Cash on Delivery
+ORD-1730,2024-10-13,Rabia Ahmed,rabia.ahmed@gmail.com,0301-8494118,KARACHI ,shalwar kameez,3,"Rs.3,898 ",Cash on Delivery
+ORD-1034,2025-03-13,Mahnoor Tariq,mahnoor.tariq@gmail.com,03455634662,lhr,sunglasses,1,"Rs.2,072 ",Credit Card
+ORD-1911,14 Sep 2024,  Ahmed Ahmed  ,ahmed.ahmed@gmail.com,0333-9599307,Karachi,LED Bulb Pack,4, 855.00,Bank Transfer
+ORD-1319,2025-07-13,Laiba Akhtar,laiba.akhtar@gmail.com,0321 2068863,Karachi,school bag,0," 2,013.00",Cash on Delivery
+ORD-1752,2025-07-26,Faisal Chaudhry,faisal.chaudhry@gmail.com,0333-5380387,Rawalpindi ,Wireless Mouse,4,Rs. 849,Cash on Delivery
+ORD-1506,2024-06-01,Yasir Zahra,yasir.zahra@gmail.com,03453984802,islamabad,tea set,5,2819,Easypaisa
+ORD-1447,2024-12-22,Maryam Hussain,maryam.hussain@gmail.com,0333-3784106,rwp,Backpack,3,2932,Bank Transfer
+ORD-1076,18 Jun 2024,Muhammad Chaudhry,muhammad.chaudhry@gmail.com,03457370211,  lahore  ,shalwar kameez,3,"Rs. 3,882",Bank Transfer
+ORD-1345,6 Aug 2024,Zainab Malik,zainab.malik@gmail.com,0321 9647567,karachi,kurti,2,1851,Credit Card
+ORD-1613,07/12/2024,Shahid Mehmood,shahid.mehmood@gmail.com,0301-2648539,Rawalpindi ,lawn suit,1,3229,Easypaisa
+ORD-1634,2024-08-08,Hassan Shah,hassan.shah@gmail.com,0321 6271403,Lahore ,led bulb pack,0,870,JazzCash
+ORD-1241,1 Nov 2025,Zainab Zahra,zainab.zahra@gmail.com,,Lahore ,Sunglasses,5,2138,JazzCash
+ORD-1021,18 Dec 2025,Yasir Siddiqui,yasir.siddiqui@gmail.com,03455579094,Karachi,bed sheet,4,"Rs. 2,485",Bank Transfer
+ORD-1418,20 Jun 2024,Saad Chaudhry,saad.chaudhry@gmail.com,03458172456,ISB,kitchen set,5,"Rs. 6,876",Bank Transfer
+ORD-1963,2025-03-10,Ali Ali,ali.ali@gmail.com,0301-6553158,lhr,sunglasses,4,"Rs.2,072 ",Credit Card
+ORD-1941,14/10/2024,Hira Tariq,hira.tariq@gmail.com,0321 5472823,RWP,Kitchen Set,3,"Rs. 6,840",Bank Transfer
+ORD-1086,8 Aug 2025,Maryam Iqbal,maryam.iqbal@gmail.com,03451966769,KHI,TEA SET,4,"Rs. 2,712",Easypaisa
+ORD-1240,03/04/2024,Tariq Hussain,tariq.hussain@gmail.com,0333-4657541,lahore,Sunglasses,1,2004,Easypaisa
+ORD-1585,2024-04-15,Sadia Farooq,sadia.farooq@gmail.com,0301-3604144,Rawalpindi,Shalwar Kameez,2,"Rs.3,738 ",Easypaisa
+ORD-1772,12 Apr 2025,Kiran Abbas,kiran.abbas@gmail.com,,Isb,  Kitchen Set  ,4,"Rs. 6,926",Cash on Delivery
+ORD-1061,02/08/2024,Danish Abbas,danish.abbas@gmail.com,0301-7262974,lahore,Wireless Mouse,1,947,Easypaisa
+ORD-1637,2024-10-18,Ali Rana,ali.rana@gmail.com,0321 8347263,Rawalpindi,Backpack,2,"Rs.2,939 ",Easypaisa
+ORD-1604,2024-03-01,Faisal Chaudhry,faisal.chaudhry@gmail.com,0321 6726001,Rawalpindi,Kitchen Set,4,"Rs.6,864 ",Easypaisa
+ORD-1015,2024-11-07,Maryam Tariq,maryam.tariq@gmail.com,03456891254,Lahore,power bank,3,3045,Easypaisa
+ORD-1164,2024-01-21,Omar Chaudhry,omar.chaudhry@gmail.com,03453916715,  KARACHI  ,Sunglasses,1,"Rs. 2,132",JazzCash
+ORD-1650,2024-02-07,Usman Hussain,usman.hussain@gmail.com,0321 9061942,KHI,Shalwar Kameez,1,"Rs. 3,772",Credit Card
+ORD-1785,08/06/2024,Maryam Akhtar,maryam.akhtar@gmail.com,0301-9964328,RWP,led bulb pack,1,"Rs. 1,026",Credit Card
+ORD-1671,2025-08-21,Noor Iqbal,noor.iqbal@gmail.com,0301-2092509,Khi,School Bag,3,1876,Bank Transfer
+ORD-1841,14/01/2024,Omar Nawaz,omar.nawaz@gmail.com,0321 8559426,Isb,Charger Cable,4,Rs. 549,Easypaisa
+ORD-1122,05/07/2024,Mahnoor Malik,ahmedgmail.com,,KHI,Lawn Suit,3,3244,Bank Transfer
+ORD-1539,26/06/2024,Laiba Asif,laiba.asif@gmail.com,03459197145,ISLAMABAD ,LED BULB PACK,1,Rs.948 ,Credit Card
+ORD-1875,9 Dec 2024,Kiran Khan,kiran.khan@gmail.com,03456910246,karachi,POWER BANK,3,3182,JazzCash
+ORD-1527,2024-12-06,  Yasir Butt  ,yasir.butt@gmail.com,03453738993,ISB,Charger Cable,4,390,Bank Transfer
+ORD-1857,21 Jan 2024,Muhammad Shah,muhammad.shah@gmail.com,0333-2562856,rawalpindi,Backpack,4,"Rs. 2,889",Easypaisa
+ORD-1435,2025-10-11,Nida Rana,nida.rana@gmail.com,0333-2988957,Khi,mobile cover,2, 623.00,Easypaisa
+ORD-1178,15/02/2025,Muhammad Nawaz,muhammad.nawaz@gmail.com,0333-7044941,Isb,charger cable,5,400,Credit Card
+ORD-1104,2025-08-16,Nida Chaudhry,nida.chaudhry@gmail.com,0333-5900455,rwp,backpack,4,"  Rs.2,944  ",Bank Transfer
+ORD-1264,2025-08-14,Ali Ali,ali.ali@gmail.com,03456031638,lahore,TABLE LAMP,3,1809,Credit Card
+ORD-1436,2025-09-26,Ahmed Akhtar,ahmed.akhtar@gmail.com,0333-7199861,Khi,BLUETOOTH HEADPHONES,4," 2,425.00",Cash on Delivery
+ORD-1855,2025-02-19,Rabia Ali,,0321 4368734,Lahore ,bluetooth headphones,5,"Rs. 2,406",Cash on Delivery
+ORD-1766,2024-06-24,Usman Hussain,usman.hussain@gmail.com,03458305474,Khi,tea set,1,"Rs.2,676 ",Cash on Delivery
+,26/11/2024,Iqra Malik,iqra.malik@gmail.com,0333-1105913,rwp,Mobile Cover,1,717,JazzCash
+ORD-1737,13/03/2025,Iqra Butt,iqra.butt@gmail.com,03454353820,Islamabad,bluetooth headphones,1,"Rs. 2,389",Easypaisa
+ORD-1434,06/08/2024,Kiran Butt,kiran.butt@gmail.com,,Lahore,Water Bottle,5,798,Bank Transfer
+ORD-1384,24 Apr 2024,,faisal.mehmood@gmail.com,0333-7334348,rawalpindi,Kurti,5,"Rs. 1,753",Easypaisa
+ORD-1488,2024-08-24,,shahid.siddiqui@gmail.com,03456701061,Karachi,MOBILE COVER,3,551,Bank Transfer
+,02/03/2025,Sana Hussain,,0321 6488523,Khi,tea set,2,"Rs. 2,677",JazzCash
+ORD-1841,14/01/2024,Omar Nawaz,omar.nawaz@gmail.com,0321 8559426,Isb,Charger Cable,4,Rs. 549,Easypaisa
+ORD-1089,24/08/2024,Mahnoor Abbas,,0321 8731427,  Pindi  ,SHALWAR KAMEEZ,2," 3,838.00",
+ORD-1144,16 Sep 2024,Nida Farooq,nida.farooq@gmail.com,0301-9064202,  Islamabad  ,Tea Set,4," 2,688.00",Credit Card
+ORD-1098,05/08/2025,Imran Ali,imran.ali@gmail.com,03458098909,Isb,Backpack,4,2949,Credit Card
+ORD-1395,26/01/2024,Bilal Asif,bilal.asif@gmail.com,0301-1785036,karachi,LED Bulb Pack,5,Rs. 948,Cash on Delivery
+ORD-1257,10/12/2025,Omar Farooq,omar.farooq@gmail.com,03455875279,Rawalpindi,Sunglasses,4,"Rs. 2,173",Cash on Delivery
+ORD-1453,28/01/2025,Ali Nawaz,ali.nawaz@gmail.com,,Islamabad,  bluetooth headphones  ,5,"Rs. 2,532",JazzCash
+ORD-1254,5 Apr 2024,Usman Tariq,,03451315519,Karachi,wrist watch,0,5468,Cash on Delivery
+ORD-1205,2025-09-04,Hamza Butt,hamza.butt@gmail.com,03456426773,islamabad,LAWN SUIT,2,"Rs. 3,216",Easypaisa
+ORD-1467,9 Oct 2024,Hassan Siddiqui,hassan.siddiqui@gmail.com,03457278644,RWP,kurti,-1,1820,Cash on Delivery
+,26/05/2024,  Amna Tariq  ,amna.tariq@gmail.com,0333-5193173,Karachi,Cricket Bat,3,"Rs.4,168 ",
+ORD-1111,2024-06-26,  Saad Iqbal  ,saad.iqbal@gmail.com,0301-5646746,lahore,SNEAKERS,5,"Rs.6,448 ",Easypaisa
+ORD-1557,06/09/2024,Noor Rana,noor.rana@gmail.com,0301-7512547,karachi,Sunglasses,3,"Rs. 2,041",
+ORD-1191,2024-02-24,Hassan Shah,hassan.shah@gmail.com,0321 4178618,rwp,Kitchen Set,4,"Rs. 6,991",Credit Card
+ORD-1486,2025-05-23,Kiran Nawaz,,0321 6267395,Rawalpindi ,BED SHEET,4,"Rs. 2,392",Easypaisa
+ORD-1139,10/10/2024,Laiba Asif,laiba.asif@gmail.com,03452194801,  rwp  ,sneakers,4,"Rs. 6,535",Cash on Delivery
+ORD-1428,2024-09-23,Hamza Mehmood,hamza.mehmood@gmail.com,0301-5346217,Rawalpindi ,  shalwar kameez  ,5,"Rs. 3,813",Cash on Delivery
+ORD-1784,15/05/2024,Hira Farooq,hira.farooq@gmail.com,0321 8912402,lahore,school bag,5,"Rs.2,037 ",Easypaisa
+ORD-1959,26/07/2025,Ali Farooq,ali.farooq@gmail.com,0321 1610902,Isb,charger cable,3,  477.00  ,Credit Card
+ORD-1716,not a date,Saad Malik,saad.malik@gmail.com,0301-7945843,Rawalpindi,backpack,4,"Rs. 2,913",JazzCash
+ORD-1465,11/07/2024,Yasir Akhtar,yasir.akhtar@gmail.com,0333-3998561,Karachi,SNEAKERS,3,"Rs. 6,562",Cash on Delivery
+ORD-1903,2025-05-24,Hassan Malik,hassan.malik@gmail.com,03458286828,lhr,charger cable,4,Rs. 457,Credit Card
+ORD-1226,4 Jan 2025,Omar Asif,omar.asif@gmail.com,0333-5573311,Lahore,kitchen set,5,6900,JazzCash
+ORD-1394,11/01/2024,Hira Ahmed,hira.ahmed@gmail.com,0321 4586506,Isb,shalwar kameez,2,"Rs. 3,834",Credit Card
+ORD-1774,19 Jun 2025,Iqra Iqbal,iqra.iqbal@gmail.com,0333-8519839,Rawalpindi ,tea set,5,"  Rs.2,719  ",Cash on Delivery
+ORD-1620,2025-06-23,Muhammad Rana,muhammad.rana@gmail.com,0301-4722508,KHI,MOBILE COVER,1,  Rs. 689  ,JazzCash
+ORD-1872,6 Feb 2024,Kiran Hussain,kiran.hussain@gmail.com,0301-7813974,Rawalpindi,school bag,1,"Rs. 1,966",JazzCash
+ORD-1840,2024-10-18,Maryam Nawaz,maryam.nawaz@gmail.com,,rwp,Bed Sheet,2,"Rs. 2,347",JazzCash
+ORD-1312,2025-04-06,Ali Raza,ali.raza@gmail.com,0321 5392083,  Karachi  ,shalwar kameez,2,3778,Easypaisa
+ORD-1682,18/10/2025,Sana Mehmood,sana.mehmood@gmail.com,0333-6240368,lhr,water bottle,3,Rs. 818,Cash on Delivery
+ORD-1489,28/12/2024,Kiran Shah,kiran.shah@gmail.com,0321 3487789,Islamabad,TABLE LAMP,1,"Rs. 1,849",Easypaisa
+ORD-1868,12 May 2024,Faisal Akhtar,faisal.akhtar@gmail.com,0321 8543726,ISB,wireless mouse,5,Rs. 862,Easypaisa
+ORD-1979,2 Jun 2024,Shahid Ali,shahid.ali@gmail.com,0333-2816657,Karachi,TABLE LAMP,5,"Rs.1,833 ",Cash on Delivery
+ORD-1332,28/01/2024,Muhammad Ahmed,muhammad.ahmed@gmail.com,03457976304,Lahore ,LED BULB PACK,5,868,Cash on Delivery
+ORD-1238,02/03/2024,Hira Nawaz,hira.nawaz@gmail.com,03452864104,Khi,led bulb pack,3, 906.00,Credit Card
+ORD-1599,2024-10-22,Sana Malik,bilal@,03453285233,  KHI  ,backpack,2," 2,957.00",Cash on Delivery
+ORD-1823,2025-09-26,Bilal Mehmood,bilal.mehmood@gmail.com,03455651104,Isb,WRIST WATCH,1,"Rs.5,388 ",Cash on Delivery
+ORD-1641,8 Mar 2024,Tariq Butt,tariq.butt@gmail.com,0321 8509132,Rawalpindi,Lawn Suit,4,"  Rs. 3,170  ",Cash on Delivery
+ORD-1619,2025-02-12,Noor Khan,noor.khan@gmail.com,0333-3993971,RWP,Power Bank,1,"Rs.3,172 ",Cash on Delivery
+ORD-1042,2025-12-24,Amna Abbas,amna.abbas@gmail.com,0333-9209880, islamabad,backpack,4,"  2,913.00  ",Easypaisa
+ORD-1442,07/07/2024,Laiba Raza,laiba.raza@gmail.com,0301-5172556,Khi,sneakers,3,"Rs. 6,477",JazzCash
+ORD-1775,19/08/2024,Nida Mehmood,nida.mehmood@gmail.com,0333-1064545,KARACHI ,Wrist Watch,5,"Rs. 5,446",Easypaisa
+ORD-1648,2025-06-13,Sana Rana,sana.rana@gmail.com,0301-3295958,lhr,KITCHEN SET,4,6937,Easypaisa
+ORD-1266,15/05/2024,Usman Shah,,0321 8080306,lahore,wireless mouse,3,918,Cash on Delivery
+ORD-1083,22 Nov 2024,Noor Iqbal,noor.iqbal@gmail.com,03453994290,Pindi,Water Bottle,1,Rs. 843,Easypaisa
+ORD-1351,10/12/2025,Ayesha Hussain,ayesha.hussain@gmail.com,0333-9874478,lhr,tea set,1,"Rs. 2,693",Bank Transfer
+ORD-1300,2024-02-16,Bilal Butt,bilal.butt@gmail.com,0321 1312439,Rawalpindi ,Bed Sheet,4,"Rs.2,321 ",Credit Card
+ORD-1357,2024-05-02,  Sadia Shah  ,sadia.shah@gmail.com,0321 6556840,KARACHI ,kurti,4,1890,JazzCash
+ORD-1359,23/02/2025,Nida Shah,nida.shah@gmail.com,0301-4039834,RWP,charger cable,2,387,Credit Card
+ORD-1694,19/04/2025,Usman Shah,usman.shah@gmail.com,0321 4950461, islamabad,Bed Sheet,4,"Rs. 2,307",JazzCash
+ORD-1733,15/08/2024,Laiba Asif,laiba.asif@gmail.com,0321 7716003,RWP,cricket bat,3,4115,
+ORD-1568,not a date,Muhammad Abbas,muhammad.abbas@gmail.com,0321 9158040,karachi,school bag,5," 1,892.00",JazzCash
+ORD-1198,2025-11-17,Tariq Khan,tariq.khan@gmail.com,0333-5764956,Isb,Water Bottle,1,Rs. 667,Easypaisa
+ORD-1542,2024-10-05,Rabia Butt,rabia.butt@gmail.com,,lahore,wrist watch,4,"Rs. 5,440",Bank Transfer
+ORD-1229,25/09/2024,Zainab Chaudhry,zainab.chaudhry@gmail.com,0301-2782574,Islamabad,Kurti,3,1948,Bank Transfer
+ORD-1508,6 Jul 2024,Iqra Abbas,iqra.abbas@gmail.com,0333-5387112,KARACHI ,table lamp,2,1731,Cash on Delivery
+ORD-1373,23 Jan 2025,Ayesha Ahmed,ayesha.ahmed@gmail.com,03452237660,Rawalpindi,water bottle,2,Rs. 670,Cash on Delivery
+ORD-1537,16/04/2024,Maryam Abbas,maryam.abbas@gmail.com,03453681345,ISLAMABAD ,Mobile Cover,-1,Rs.632 ,Credit Card
+ORD-1948,3 Jan 2025,Laiba Nawaz,,0333-1632454,Islamabad,LAWN SUIT,3,"Rs.3,248 ",Credit Card
+ORD-1709,21/08/2024,Yasir Asif,yasir.asif@gmail.com,0301-1462318,Isb,Kurti,4,1774,Cash on Delivery
+ORD-1114,05/06/2024,Danish Rana,danish.rana@gmail.com,03456620552,lhr,mobile cover,5,Rs. 710,Bank Transfer
+ORD-1353,03/02/2025,Shahid Asif,shahid.asif@gmail.com,0333-1963205,Karachi,Lawn Suit,4,3273,JazzCash
+ORD-1684,22 Jul 2024,Zainab Malik,sana@.com,0301-8296545,Lahore ,wrist watch,1,"Rs. 5,379",Easypaisa
+ORD-1826,2024-10-21,Fatima Rana,fatima.rana@gmail.com,0301-8829244,Islamabad,mobile cover,4,Rs. 637,Credit Card
+ORD-1188,23/08/2024,Amna Ahmed,amna.ahmed@gmail.com,,Lahore ,mobile cover,5,Rs. 691,Credit Card
+ORD-1390,2024-02-05,Ayesha Butt,ayesha.butt@gmail.com,0333-2298244,RWP,school bag,1,"Rs. 1,955",Cash on Delivery
+ORD-1692,2 Jul 2024,Kiran Zahra,kiran.zahra@gmail.com,03452106581,RWP,Mobile Cover,5,Rs. 577,Easypaisa
+ORD-1017,2025-01-10,  Saad Farooq  ,saad.farooq@gmail.com,03458411939,rwp,WATER BOTTLE,2,Rs. 818,Credit Card
+ORD-1565,26/10/2024,Yasir Farooq,yasir.farooq@gmail.com,0321 4071536,Khi,Power Bank,5,3117,JazzCash
+ORD-1153,2024-11-09,Muhammad Nawaz,muhammad.nawaz@gmail.com,0333-4422567,Karachi,Tea Set,5,"Rs.2,707 ",Credit Card
+ORD-1271,23 Sep 2024,Hassan Hussain,hassan.hussain@gmail.com,03458574743,  Rawalpindi  ,tea set,5,"Rs.2,733 ",
+ORD-1837,13/09/2025,Tariq Khan,tariq.khan@gmail.com,0333-1965266,Rawalpindi ,mobile cover,1,725,Credit Card
+ORD-1153,2024-11-09,Muhammad Nawaz,muhammad.nawaz@gmail.com,0333-4422567,Karachi,Tea Set,5,"Rs.2,707 ",Credit Card
+ORD-1895,2024-09-14,Ayesha Siddiqui,sana@.com,03453588109,Karachi,cricket bat,3,"Rs. 4,116",Easypaisa
+ORD-1367,05/09/2025,Hamza Iqbal,hamza.iqbal@gmail.com,,Islamabad,Kurti,1,"Rs. 1,783",Cash on Delivery
+ORD-1954,2024-01-12,Saad Akhtar,saad.akhtar@gmail.com,03456836258,Rawalpindi ,power bank,5,"  3,075.00  ",JazzCash
+ORD-1171,2025-08-15,Rabia Malik,rabia.malik@gmail.com,0321 5798393,Pindi,tea set,2,"Rs. 2,817",
+ORD-1282,24 Feb 2024,Noor Raza,noor.raza@gmail.com,0301-5350628,Isb,led bulb pack,2,1017,Bank Transfer
+ORD-1915,14/09/2024,Kiran Butt,kiran.butt@gmail.com,03452118934,lhr,Charger Cable,2,350,JazzCash
+ORD-1590,3 Jan 2024,Sana Iqbal,sana.iqbal@gmail.com,0333-7991989,Isb,Wireless Mouse,2,  Rs.886  ,Easypaisa
+ORD-1362,2025-12-05,Maryam Chaudhry,maryam.chaudhry@gmail.com,0333-5236674,Karachi,LED Bulb Pack,1,973,Credit Card
+ORD-1985,18 Jan 2024,Ahmed Abbas,ahmed.abbas@gmail.com,0321 3098186,RWP,Sunglasses,4," 2,116.00",Cash on Delivery
+ORD-1245,2025-03-26,Hamza Butt,hamza.butt@gmail.com,0333-9124251,islamabad,wrist watch,4,5342,JazzCash
+ORD-1930,2025-10-18,Usman Tariq,usman.tariq@gmail.com,03454702852,KARACHI ,Mobile Cover,1,574,
+ORD-1115,28 Jan 2024,Ayesha Tariq,ayesha.tariq@gmail.com,03457106512,rawalpindi,Kitchen Set,1,"Rs.6,941 ",Bank Transfer
+ORD-1103,2025-03-17,Ayesha Raza,ayesha.raza@gmail.com,03454116429,rwp,sneakers,3,"Rs. 6,435",Bank Transfer
+ORD-1743,8 Oct 2024,Usman Farooq,usman.farooq@gmail.com,03459925148,Karachi,Lawn Suit,5,"Rs. 3,221",JazzCash
+ORD-1960,2025-10-01,Ali Tariq,ali.tariq@gmail.com,0333-6779425,Lahore,WATER BOTTLE,3,697,Cash on Delivery
+ORD-1817,28 Nov 2024,Hira Mehmood,no-email,0321 1531957,Rawalpindi,wireless mouse,4,Rs. 756,JazzCash
+ORD-1081,2024-09-23,Rabia Ali,rabia.ali@gmail.com,0321 2036128,Rawalpindi ,Kitchen Set,4,"Rs.6,829 ",Credit Card
+ORD-1193,2024-04-28,Maryam Khan,maryam.khan@gmail.com,0301-5629792,KARACHI ,wrist watch,3," 5,393.00",JazzCash
+ORD-1339,10/07/2025,  Noor Chaudhry  ,noor.chaudhry@gmail.com,0321 9725065,Karachi,kurti,5,"Rs. 1,869",Bank Transfer
+ORD-1943,17/06/2025,Muhammad Farooq,muhammad.farooq@gmail.com,03452698996,Rawalpindi ,Backpack,5,"Rs. 2,963",Credit Card
+ORD-1908,,Saad Zahra,saad.zahra@gmail.com,03456445335,KHI,water bottle,4, 699.00,Credit Card
+ORD-1636,08/01/2024,Ayesha Siddiqui,ayesha.siddiqui@gmail.com,0301-5196416,  RWP  ,Mobile Cover,4,720,JazzCash
+ORD-1504,2024-10-06,Shahid Siddiqui,shahid.siddiqui@gmail.com,0301-6519070,KARACHI ,wireless mouse,3, 840.00,JazzCash
+ORD-1769,17/03/2025,Tariq Rana,tariq.rana@gmail.com,03454679917,Khi,kurti,2,"Rs. 1,930",Cash on Delivery
+ORD-1230,28/07/2024,Danish Chaudhry,danish.chaudhry@gmail.com,03457449562,ISB,CHARGER CABLE,3,Rs.435 ,Bank Transfer
+ORD-1845,2024-04-20,Shahid Ali,shahid.ali@gmail.com,0321 1580404,  lahore  ,sneakers,2," 6,401.00",JazzCash
+ORD-1239,27/08/2025,Danish Chaudhry,danish.chaudhry@gmail.com,0333-5138170,KHI,led bulb pack,5, 888.00,Cash on Delivery
+ORD-1801,23/12/2024,Ali Ali,ali.ali@gmail.com,0333-4608636,lahore,Wireless Mouse,1,765,
+ORD-1689,2024-11-12,Fatima Siddiqui,fatima.siddiqui@gmail.com,0301-8838718,islamabad,Mobile Cover,2,  732.00  ,Easypaisa
+ORD-1704,2024-01-26,Hira Khan,,0301-1989886,RWP,Charger Cable,1,Rs. 518,JazzCash
+ORD-1701,20/02/2024,Laiba Abbas,laiba.abbas@gmail.com,0321 3311410,rawalpindi,  Cricket Bat  ,4,4185,Cash on Delivery
+ORD-1791,2024-09-03,Saad Tariq,saad.tariq@gmail.com,0301-6646529,Khi,School Bag,3,"Rs. 1,930",Bank Transfer
+ORD-1272,23 May 2024,Noor Ali,noor.ali@gmail.com,0321 7728249,ISLAMABAD ,sunglasses,5,"Rs. 2,030",Credit Card
+ORD-1958,02/09/2024,Maryam Hussain,maryam.hussain@gmail.com,0321 9794463,Islamabad,sneakers,3,6426,Easypaisa
+ORD-1476,2025-06-23,Ahmed Tariq,ahmed.tariq@gmail.com,0333-8973956,Pindi,Sneakers,-1,6437,Bank Transfer
+ORD-1143,2024-08-23,Omar Hussain,omar.hussain@gmail.com,0333-8061051,RWP,Bed Sheet,1,"Rs.2,430 ",Cash on Delivery
+ORD-1067,27/07/2024,Tariq Chaudhry,,03458549319,lahore,Kitchen Set,5,6963,JazzCash
+ORD-1933,18 Mar 2024,Iqra Iqbal,iqra.iqbal@gmail.com,0321 1013314,Rawalpindi,charger cable,3,Rs. 420,Cash on Delivery
+ORD-1898,8 Mar 2024,Ahmed Zahra,ahmed.zahra@gmail.com,0321 8953202, islamabad,sunglasses,2,"Rs. 2,041",Easypaisa
+ORD-1215,2024-03-03,Tariq Farooq,tariq.farooq@gmail.com,0301-6683095,Karachi,table lamp,1,1672,JazzCash
+ORD-1320,2024-11-17,Maryam Shah,maryam.shah@gmail.com,0321 7184958,Lahore ,power bank,1,3033,Bank Transfer
+ORD-1097,10/06/2024,Mahnoor Asif,,0333-6467463,KARACHI ,tea set,5,2701,Credit Card
+ORD-1916,15-13-2024,Zainab Tariq,zainab.tariq@gmail.com,03453780762,Khi,power bank,5,"Rs. 3,053",Bank Transfer
+ORD-1190,2025-12-19,Omar Chaudhry,,0321 4703113,Karachi,KITCHEN SET,1,6892,Bank Transfer
+ORD-1674,6 Mar 2025,Yasir Nawaz,yasir.nawaz@gmail.com,0321 6973542,KHI,wrist watch,1,"Rs. 5,438",Cash on Delivery
+ORD-1024,2024-10-26,Tariq Farooq,tariq.farooq@gmail.com,0333-7217147,Isb,School Bag,1," 1,960.00",Bank Transfer
+ORD-1352,2025-03-22,Ali Khan,ali.khan@gmail.com,0321 5485722,Khi,kitchen set,3,6919,Easypaisa
+ORD-1981,10/07/2024,Ayesha Iqbal,ayesha.iqbal@gmail.com,0301-9171481,islamabad,Kitchen Set,1," 6,903.00",Credit Card
+ORD-1918,27/11/2024,  Yasir Raza  ,yasir.raza@gmail.com,03455575695, islamabad,Power Bank,3," 3,119.00",Credit Card
+ORD-1652,2025-02-02,Faisal Khan,faisal.khan@gmail.com,03455106198,Lahore ,wrist watch,5,"Rs. 5,418",Credit Card
+ORD-1936,21 Sep 2025,Imran Malik,imran.malik@gmail.com,0301-3395583,LAHORE,backpack,2,2803,Cash on Delivery
+ORD-1706,2024-10-09,Sadia Siddiqui,sadia.siddiqui@gmail.com,0321 2938893,karachi,  Sneakers  ,5,"Rs. 6,421",Cash on Delivery
+ORD-1136,09/04/2024,Faisal Raza,faisal.raza@gmail.com,0333-8110298,KARACHI ,school bag,3,2023,Credit Card
+ORD-1693,19/07/2025,Laiba Akhtar,laiba.akhtar@gmail.com,03456276469,RWP,table lamp,4,"Rs. 1,824",Bank Transfer
+ORD-1040,9 Mar 2024,Hira Rana,hira.rana@gmail.com,,islamabad,Kitchen Set,2,"Rs.6,973 ",Bank Transfer
+ORD-1363,28/09/2025,Muhammad Iqbal,muhammad.iqbal@gmail.com,03459544273,Khi,Charger Cable,2,Rs. 397,Credit Card
+ORD-1113,19/07/2024,Laiba Ahmed,laiba.ahmed@gmail.com,0301-2109227,Rawalpindi,Bed Sheet,1,2416,Cash on Delivery
+ORD-1360,2025-01-10,Fatima Rana,fatima.rana@gmail.com,0321 5706947,Lahore,backpack,1,"Rs.2,813 ",Easypaisa
+ORD-1573,8 Mar 2025,Hira Raza,hira.raza@gmail.com,0301-6460612,Isb,cricket bat,1,"Rs. 4,220",JazzCash
+ORD-1344,,Omar Hussain,omar.hussain@gmail.com,03453307889,KARACHI ,Cricket Bat,2,"Rs.4,155 ",JazzCash
+ORD-1142,26/03/2024,Yasir Chaudhry,yasir.chaudhry@gmail.com,0301-4832222,Rawalpindi,sneakers,1,"  6,496.00  ",Easypaisa
+ORD-1432,6 Apr 2025,Usman Mehmood,usman.mehmood@gmail.com,0333-3026500,Karachi,charger cable,1,Rs. 460,JazzCash
+ORD-1065,2024-09-12,Shahid Ali,shahid.ali@gmail.com,0321 5187788,  KHI  ,table lamp,5,"Rs. 1,680",Easypaisa
+ORD-1030,22 Oct 2025,Hassan Tariq,hassan.tariq@gmail.com,0321 8132648,lahore,mobile cover,2,628,Credit Card
+ORD-1576,2024-07-02,Hira Shah,,0301-3441713,Lahore ,Sunglasses,4,2019,Easypaisa
+ORD-1248,28/09/2024,Ali Shah,ahmedgmail.com,03454262330,lhr,Wireless Mouse,1,  Rs. 920  ,JazzCash
+ORD-1412,2025-08-13,Ayesha Chaudhry,,0321 6031885,rwp,wireless mouse,5,924,Credit Card
+ORD-1703,6 Sep 2024,Usman Nawaz,usman.nawaz@gmail.com,0301-6504576,KHI,Charger Cable,5,Rs. 396,Easypaisa
+ORD-1644,2025-10-04,  Sadia Tariq  ,sadia.tariq@gmail.com,0321 5374296,Lahore ,led bulb pack,3,Rs. 949,Credit Card
+ORD-1683,2024-02-16,Omar Malik,bilal@,03454475258,lahore,  SNEAKERS  ,2,6425,Easypaisa
+ORD-1354,2025-09-24,Amna Khan,amna.khan@gmail.com,0321 1710615,Rawalpindi,backpack,2,"Rs. 2,931",Cash on Delivery
+ORD-1808,04/02/2024,Ayesha Iqbal,ayesha.iqbal@gmail.com,03453864366,KARACHI ,Bluetooth Headphones,5,"Rs. 2,455",Credit Card
+ORD-1651,24 Aug 2025,Sana Siddiqui,sana.siddiqui@gmail.com,0333-1106793,Rawalpindi ,sunglasses,1,"Rs. 2,134",JazzCash
+ORD-1277,7 Feb 2024,Sadia Ahmed,bilal@,0321 3823521,ISB,Kurti,2," 1,856.00",JazzCash
+ORD-1323,14/06/2025,Hira Ali,,03451748853,Islamabad,Kurti,4,"Rs. 1,847",Bank Transfer
+ORD-1605,12/06/2024,Yasir Tariq,yasir.tariq@gmail.com,0321 9933632,KHI,shalwar kameez,1,3726,JazzCash
+ORD-1865,28 Oct 2025,Imran Raza,imran.raza@gmail.com,0333-1403834, islamabad,Kitchen Set,5,"Rs. 6,835",Cash on Delivery
+ORD-1146,2024-12-24,Nida Raza,nida.raza@gmail.com,03459097940,rwp,kurti,3,"Rs. 1,906",
+,21/12/2025,Sadia Zahra,sadia.zahra@gmail.com,03457972881,  Khi  ,wireless mouse,4,856,Cash on Delivery
+ORD-1502,16 Nov 2024,Rabia Akhtar,rabia.akhtar@gmail.com,0333-1950471,LAHORE,Sneakers,3,"Rs.6,507 ",Easypaisa
+ORD-1757,10/09/2024,Laiba Ahmed,laiba.ahmed@gmail.com,0321 2524494,Rawalpindi ,bluetooth headphones,3,2364,Bank Transfer
+ORD-1233,27/03/2025,Imran Hussain,imran.hussain@gmail.com,,RWP,sunglasses,4,"Rs. 2,083",Credit Card
+ORD-1458,2025-10-02,Hira Mehmood,hira.mehmood@gmail.com,03453663391,KARACHI ,water bottle,1, 697.00,Easypaisa
+ORD-1479,23/12/2024,Laiba Raza,laiba.raza@gmail.com,,islamabad,POWER BANK,1,"Rs. 3,053",Credit Card
+ORD-1714,2025-08-16,Hassan Abbas,hassan.abbas@gmail.com,0321 9035984,  Pindi  ,water bottle,3,728,Easypaisa
+ORD-1047,2025-02-14,Iqra Abbas,iqra.abbas@gmail.com,0333-5825620,ISB,SHALWAR KAMEEZ,2,3868,Cash on Delivery
+ORD-1581,18/12/2024,Sana Butt,sana.butt@gmail.com,0333-8034544,islamabad,cricket bat,4,"Rs. 4,269",Easypaisa
+ORD-1201,21 Mar 2024,Yasir Rana,yasir.rana@gmail.com,0301-3651604,Rawalpindi ,Cricket Bat,2,"Rs. 4,286",Easypaisa
+ORD-1942,18 Oct 2025,Tariq Siddiqui,tariq.siddiqui@gmail.com,03454398191,KHI,cricket bat,1,4186,JazzCash
+ORD-1618,2024-06-25,Maryam Iqbal,maryam.iqbal@gmail.com,0333-7765901,lhr,Tea Set,3," 2,699.00",Cash on Delivery
+ORD-1777,20 Sep 2024,Fatima Iqbal,fatima.iqbal@gmail.com,0333-5539236,lhr,water bottle,2,650,Credit Card
+ORD-1940,14 Apr 2024,Amna Malik,amna.malik@gmail.com,0321 5068524,karachi,table lamp,1,"Rs.1,735 ",Bank Transfer
+ORD-1177,2025-05-26,Kiran Tariq,kiran.tariq@gmail.com,0321 7390162,Karachi,kurti,4," 1,784.00",Credit Card
+ORD-1288,26 Oct 2025,Hamza Hussain,hamza.hussain@gmail.com,0321 1704130,islamabad,Kurti,2,"Rs. 1,936",Bank Transfer
+ORD-1202,1 Mar 2024,Shahid Shah,shahid.shah@gmail.com,0301-5477211,Lahore,Kurti,4,1784,Credit Card
+ORD-1041,2024-11-12,Kiran Nawaz,kiran.nawaz@gmail.com,0321 8910069, islamabad,Table Lamp,3,1816,JazzCash
+ORD-1053,2025-05-26,Hassan Chaudhry,hassan.chaudhry@gmail.com,0333-9511700,Khi,sunglasses,3,"Rs. 2,073",Cash on Delivery
+ORD-1009,2024-09-04,Hamza Tariq,hamza.tariq@gmail.com,03453790237,Khi,lawn suit,4,"Rs. 3,115",Cash on Delivery
+ORD-1843,6 Feb 2025,Shahid Chaudhry,shahid.chaudhry@gmail.com,0301-2977579,lhr,Tea Set,1,"Rs.2,682 ",Bank Transfer
+ORD-1751,2025-07-28,Fatima Farooq,fatima.farooq@gmail.com,0301-2075223,Pindi,Mobile Cover,1,Rs.584 ,JazzCash
+ORD-1170,2025-03-04,Amna Tariq,amna.tariq@gmail.com,03453696736,Islamabad,Sunglasses,4,2153,Cash on Delivery
+ORD-1475,2024-07-22,Saad Hussain,saad.hussain@gmail.com,0301-5078015,Lahore,  TEA SET  ,4,"Rs. 2,842",
+ORD-1411,11 Dec 2024,Imran Farooq,imran.farooq@gmail.com,0321 9570152,karachi,table lamp,2,1727,Cash on Delivery
+ORD-1276,2024-07-06,Noor Nawaz,noor.nawaz@gmail.com,0321 3537801,Rawalpindi,kitchen set,1,"Rs. 6,920",Bank Transfer
+ORD-1545,23/11/2024,Danish Farooq,danish.farooq@gmail.com,,rwp,CHARGER CABLE,3,Rs. 529,Easypaisa
+ORD-1180,24/05/2025,Ahmed Ahmed,ahmed.ahmed@gmail.com,0301-2343263,Islamabad,Power Bank,4,"Rs. 3,140",Bank Transfer
+ORD-1611,21/07/2024,Iqra Hussain,iqra.hussain@gmail.com,0321 1886368,rawalpindi,Bed Sheet,5,2455,Cash on Delivery
+ORD-1971,2025-10-23,Shahid Tariq,shahid.tariq@gmail.com,0333-4475888,KARACHI ,Table Lamp,5,"Rs. 1,747",JazzCash
+ORD-1739,22/11/2025,Kiran Mehmood,kiran.mehmood@gmail.com,0301-4089229,karachi,Cricket Bat,5,"Rs. 4,186",Cash on Delivery
+ORD-1370,10/11/2025,Kiran Siddiqui,kiran.siddiqui@gmail.com,03455548190,LAHORE,Cricket Bat,1,"  4,100.00  ",JazzCash
+ORD-1062,2025-08-02,Zainab Ahmed,zainab.ahmed@gmail.com,0333-1703065,KHI,LAWN SUIT,1,3292,Easypaisa
+ORD-1819,2024-02-20,Sadia Farooq,sadia.farooq@gmail.com,0321 1114816,Lahore ,Water Bottle,3,Rs. 710,Bank Transfer
+ORD-1327,2024-04-14,Rabia Zahra,rabia.zahra@gmail.com,0333-9995633,ISB,bluetooth headphones,4," 2,523.00",JazzCash
+ORD-1313,13/09/2024,Yasir Ahmed,yasir.ahmed@gmail.com,0321 8206488,lahore,led bulb pack,1,"  Rs.1,011  ",JazzCash
+ORD-1810,09/04/2024,Rabia Ahmed,,0301-9554056,Rawalpindi,led bulb pack,5,Rs. 955,Bank Transfer
+ORD-1568,not a date,Muhammad Abbas,muhammad.abbas@gmail.com,0321 9158040,karachi,school bag,5," 1,892.00",JazzCash
+ORD-1782,2024-06-24,Mahnoor Ali,mahnoor.ali@gmail.com,0321 3788778,karachi,Cricket Bat,1," 4,117.00",Bank Transfer
+ORD-1025,27 Apr 2024,Nida Mehmood,nida.mehmood@gmail.com,03458796514,Lahore,MOBILE COVER,0,596,Easypaisa
+ORD-1365,02/06/2024,Usman Siddiqui,usman.siddiqui@gmail.com,0321 6964017,Lahore,SCHOOL BAG,5,"Rs.1,877 ",Bank Transfer
+ORD-1033,15 May 2024,Muhammad Nawaz,muhammad.nawaz@gmail.com,0321 3037191,lhr,bed sheet,4,"Rs. 2,323",Cash on Delivery
+ORD-1354,2025-09-24,Amna Khan,amna.khan@gmail.com,0321 1710615,Rawalpindi,backpack,2,"Rs. 2,931",Cash on Delivery
+ORD-1888,24 Sep 2024,Fatima Siddiqui,fatima.siddiqui@gmail.com,0301-9102857,ISB,Charger Cable,3,Rs. 406,JazzCash
+ORD-1346,2025-11-15,Faisal Iqbal,faisal.iqbal@gmail.com,03453047685,  Rawalpindi  ,Mobile Cover,5,Rs. 672,Cash on Delivery
+ORD-1708,2024-11-28,Zainab Asif,zainab.asif@gmail.com,0301-3313573,Khi,  Power Bank  ,1,"Rs. 3,100",
+ORD-1612,23/04/2024,Nida Chaudhry,nida.chaudhry@gmail.com,03452198484,  islamabad  ,LED Bulb Pack,4,Rs.892 ,Easypaisa
+ORD-1441,4 Nov 2024,Saad Raza,saad.raza@gmail.com,03451354296, islamabad,bed sheet,3,"Rs.2,496 ",Cash on Delivery
+ORD-1747,2024-10-23,Ayesha Mehmood,ayesha.mehmood@gmail.com,03457223705,islamabad,sneakers,1,6441,Bank Transfer
+ORD-1893,02/01/2024,Ayesha Mehmood,ayesha.mehmood@gmail.com,03453232174,Lahore ,Tea Set,3,"Rs.2,715 ",Credit Card
+ORD-1996,13 Feb 2025,Nida Zahra,nida.zahra@gmail.com,03459541064,Khi,Wireless Mouse,-2,918,JazzCash
+ORD-1308,2025-11-20,Rabia Siddiqui,rabia.siddiqui@gmail.com,0333-8182422,Isb,POWER BANK,5,"Rs. 3,049",Cash on Delivery
+ORD-1258,2024-06-07,Saad Hussain,saad.hussain@gmail.com,03458125354,lhr,Tea Set,4,2741,Credit Card
+ORD-1665,2025-12-28,Faisal Khan,faisal.khan@gmail.com,0333-3092029,Khi,Power Bank,4,3094,Easypaisa
+ORD-1122,05/07/2024,Mahnoor Malik,ahmedgmail.com,,KHI,Lawn Suit,3,3244,Bank Transfer
+ORD-1673,2024-09-26,Kiran Khan,kiran.khan@gmail.com,0321 9605960,Islamabad,Mobile Cover,1,Rs.737 ,Credit Card
+ORD-1224,2024-05-09,Hassan Ahmed,hassan.ahmed@gmail.com,,rwp,Kitchen Set,4,"Rs.6,894 ",Easypaisa
+,04/03/2024,Sana Hussain,sana.hussain@gmail.com,03459158591,LAHORE,Cricket Bat,4,4172,Cash on Delivery
+ORD-1625,2024-06-12,Ayesha Raza,ayesha.raza@gmail.com,,Khi,LED BULB PACK,5,"  1,014.00  ",Credit Card
+ORD-1824,2024-12-13,Zainab Tariq,zainab.tariq@gmail.com,03455021791,Rawalpindi,Wireless Mouse,5,Rs. 848,Cash on Delivery
+ORD-1790,1 Aug 2024,  Muhammad Akhtar  ,user@@gmail.com,0301-9877175,lahore,SUNGLASSES,2," 2,133.00",Credit Card
+ORD-1419,2024-09-19,Hassan Raza,hassan.raza@gmail.com,0301-9686567,ISB,WRIST WATCH,3,"Rs. 5,467",Easypaisa
+ORD-1667,2024-03-19,Kiran Zahra,kiran.zahra@gmail.com,0301-2814986,rwp,sunglasses,4,"Rs. 2,026",Bank Transfer
+ORD-1906,18 May 2025,Hassan Hussain,hassan.hussain@gmail.com,0301-4824843,Pindi,SHALWAR KAMEEZ,2," 3,735.00",Credit Card
+ORD-1792,25 Jan 2025,Shahid Khan,shahid.khan@gmail.com,0301-6342149,Islamabad,Sunglasses,5,"Rs. 2,020",Credit Card
+ORD-1163,01/09/2024,Danish Ali,danish.ali@gmail.com,0321 9625782,rwp,Water Bottle,2,Rs.838 ,Easypaisa
+ORD-1250,18/05/2024,Usman Shah,usman.shah@gmail.com,0321 6098837,Islamabad,tea set,3,"Rs.2,813 ",
+ORD-1298,8 Apr 2024,,iqra.raza@gmail.com,03456375942,Isb,Wireless Mouse,1,837,Bank Transfer
+ORD-1624,13/08/2024,Faisal Khan,faisal.khan@gmail.com,0321 9713066,  Karachi  ,Shalwar Kameez,2,3714,JazzCash
+ORD-1923,23 May 2025,Rabia Akhtar,rabia.akhtar@gmail.com,0321 1750150,Islamabad,power bank,3," 3,123.00",Cash on Delivery
+ORD-1591,2024-01-04,Hassan Asif,hassan.asif@gmail.com,03455313296,  RWP  ,power bank,2,"Rs. 3,092",Easypaisa
+ORD-1947,25/07/2024,Laiba Mehmood,laiba.mehmood@gmail.com,0321 1568535,Rawalpindi ,Wireless Mouse,2, 871.00,Bank Transfer
+ORD-1005,2025-09-25,Iqra Khan,iqra.khan@gmail.com,0321 2871534,Karachi,Kurti,3,"Rs.1,878 ",Credit Card
+ORD-1483,2024-03-10,Ali Chaudhry,ali.chaudhry@gmail.com,03456167665,Khi,wrist watch,4," 5,314.00",Easypaisa
+ORD-1538,2025-02-20,Maryam Akhtar,maryam.akhtar@gmail.com,0333-7263852,Karachi,backpack,3,"Rs. 2,906",Easypaisa
+ORD-1374,2025-12-01,Nida Asif,nida.asif@gmail.com,0321 2006646,Isb,Sunglasses,4,"Rs.2,141 ",Easypaisa
+ORD-1485,2024-01-04,Ali Akhtar,ali.akhtar@gmail.com,0333-7198322,Isb,table lamp,1," 1,733.00",Bank Transfer
+ORD-1472,20/02/2025,Usman Akhtar,usman.akhtar@gmail.com,0321 1383084,Karachi,School Bag,1,2040,Bank Transfer
+ORD-1831,24/02/2024,Sana Khan,sana.khan@gmail.com,0301-2251483,Rawalpindi,wireless mouse,1,846,Easypaisa
+ORD-1679,21 Oct 2025,Shahid Tariq,shahid.tariq@gmail.com,0321 7834693,Khi,Sneakers,3," 6,447.00",Cash on Delivery
+ORD-1882,2024-02-23,Laiba Farooq,laiba.farooq@gmail.com,0333-4257651,Karachi,charger cable,4,475,JazzCash
+ORD-1031,2025-06-20,Rabia Malik,rabia.malik@gmail.com,0301-2532210,RWP,BACKPACK,4,"Rs. 2,871",Credit Card
+ORD-1158,2024-07-22,Omar Siddiqui,,0333-1763646,ISLAMABAD ,Shalwar Kameez,3,"Rs. 3,855",Bank Transfer
+ORD-1247,2024-10-22,Faisal Farooq,,0301-8417300,Pindi,Charger Cable,3,356,JazzCash
+ORD-1321,07/10/2024,Zainab Akhtar,zainab.akhtar@gmail.com,0321 5621132,Karachi,Table Lamp,5,1713,Credit Card
+ORD-1531,2024-08-22,Mahnoor Farooq,,,islamabad,mobile cover,3,Rs. 566,JazzCash
+ORD-1307,15 Oct 2025,Danish Tariq,danish.tariq@gmail.com,,KARACHI ,Lawn Suit,1,"Rs. 3,300",Bank Transfer
+ORD-1850,16 Aug 2025,Maryam Tariq,maryam.tariq@gmail.com,0321 3343065,LAHORE,Bluetooth Headphones,2,2373,JazzCash
+ORD-1402,32/01/2024,Sana Ali,sana.ali@gmail.com,0321 7575126,Lahore ,bed sheet,2,2388,Credit Card
+ORD-1678,18/05/2024,Ahmed Rana,,0321 4824400,Lahore ,TABLE LAMP,5,1763,Cash on Delivery
+ORD-1445,2024-08-19,Ayesha Abbas,ayesha.abbas@gmail.com,0321 7764490,Isb,tea set,3,"Rs. 2,839",JazzCash
+ORD-1222,19/01/2024,Iqra Mehmood,iqra.mehmood@gmail.com,0321 2898583,Lahore ,SNEAKERS,5,"Rs. 6,556",Bank Transfer
+ORD-1507,11 Feb 2025,Laiba Farooq,,0333-5125577,Isb,school bag,-2," 1,912.00",Bank Transfer
+ORD-1043,2024-01-26,Hassan Shah,hassan.shah@gmail.com,0321 4442778,Rawalpindi ,School Bag,5,"Rs. 1,850",JazzCash
+ORD-1853,6 Mar 2024,Omar Raza,omar.raza@gmail.com,0333-9947014,karachi,Bed Sheet,3,"Rs. 2,414",Bank Transfer
+ORD-1328,2025-11-24,Saad Butt,saad.butt@gmail.com,,Pindi,WATER BOTTLE,2,Rs. 808,JazzCash
+ORD-1532,26/06/2025,Usman Mehmood,usman.mehmood@gmail.com,0301-3046457,Rawalpindi,Sunglasses,1,2000,JazzCash
+ORD-1724,2024-07-06,Ali Ali,ali.ali@gmail.com,03458043067,ISB,school bag,4," 1,992.00",Bank Transfer
+ORD-1469,28/11/2024,Omar Nawaz,omar.nawaz@gmail.com,0321 9162761,LAHORE,water bottle,3,Rs.765 ,Cash on Delivery
+ORD-1608,02/12/2024,Muhammad Raza,muhammad.raza@gmail.com,0333-4315927,Karachi,Tea Set,2,"Rs. 2,808",Cash on Delivery
+ORD-1789,2025-06-15,Yasir Akhtar,yasir.akhtar@gmail.com,0321 9225504,ISB,sunglasses,2,2018,Credit Card
+ORD-1549,4 Apr 2024,,,0301-1509483, islamabad,mobile cover,5,727,Easypaisa
+,2025-11-06,Danish Farooq,danish.farooq@gmail.com,03451261597,islamabad,school bag,5,"Rs. 1,881",Easypaisa
+ORD-1725,2024-06-12,Hassan Mehmood,hassan.mehmood@gmail.com,03451606961,Khi,Kitchen Set,3,"Rs.6,954 ",JazzCash
+ORD-1858,2025-04-26,,yasir.malik@gmail.com,03455654724,  Isb  ,backpack,3,2825,Bank Transfer
+ORD-1879,2025-10-03,Sadia Malik,sadia.malik@gmail.com,03459666878,lahore,Wrist Watch,5,"Rs. 5,420",Credit Card
+ORD-1753,10/04/2024,Kiran Ahmed,kiran.ahmed@gmail.com,0301-4072102,ISLAMABAD ,bluetooth headphones,-2,2532,Credit Card
+ORD-1575,2025-07-13,Hira Farooq,no-email,0321 1400570,islamabad,KURTI,2," 1,865.00",JazzCash
+ORD-1135,2024-10-18,Rabia Butt,rabia.butt@gmail.com,,  Karachi  ,tea set,5," 2,849.00",JazzCash
+ORD-1677,2024-07-18,Tariq Farooq,tariq.farooq@gmail.com,03455456778,lahore,school bag,1,1889,Cash on Delivery
+ORD-1521,2024-11-07,Danish Ali,danish.ali@gmail.com,0321 1424625,  lhr  ,power bank,5,"Rs. 3,081",Cash on Delivery
+ORD-1449,09/07/2025,Saad Farooq,saad.farooq@gmail.com,0321 2299833,lahore,sneakers,1,"Rs.6,432 ",Credit Card
+ORD-1764,05/03/2025,Ahmed Zahra,ahmed.zahra@gmail.com,0321 2196817,islamabad,Table Lamp,3,"Rs.1,843 ",Credit Card
+ORD-1519,2024-03-24,Hassan Raza,hassan.raza@gmail.com,0333-9996951,Lahore,Bed Sheet,4," 2,351.00",
+ORD-1623,25 Mar 2025,Mahnoor Asif,mahnoor.asif@gmail.com,0321 3862204,islamabad,  WIRELESS MOUSE  ,3,836,Cash on Delivery
+ORD-1742,19 Jul 2025,Saad Ali,,0321 8564163,Isb,Table Lamp,2,"Rs. 1,654",Bank Transfer
+ORD-1427,02/07/2024,Hira Chaudhry,hira.chaudhry@gmail.com,03452074471,Rawalpindi ,Bed Sheet,3," 2,366.00",JazzCash
+ORD-1233,27/03/2025,Imran Hussain,imran.hussain@gmail.com,,RWP,sunglasses,4,"Rs. 2,083",Credit Card
+ORD-1780,2024-05-09,Fatima Tariq,fatima.tariq@gmail.com,0333-9119299,KHI,Mobile Cover,4,  Rs. 645  ,Cash on Delivery
+ORD-1102,2024-06-11,Saad Hussain,saad.hussain@gmail.com,0333-9212178,KHI,  bed sheet  ,1,"Rs. 2,389",Bank Transfer
+ORD-1524,2024-06-11,Hamza Butt,hamza.butt@gmail.com,0321 3233293,Pindi,water bottle,2,Rs.836 ,Credit Card
